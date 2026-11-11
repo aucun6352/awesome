@@ -1,0 +1,116 @@
+# Awesome
+
+관심 있는 GitHub 저장소를 주제별로 정리한 개인 목록입니다. 등록은 실사용이나 품질 보증을 뜻하지 않습니다.
+
+## AI 코딩 에이전트와 오케스트레이션
+
+- [anomalyco/opencode](https://github.com/anomalyco/opencode) - 오픈소스 AI 코딩 에이전트.
+- [code-yeongyu/oh-my-openagent](https://github.com/code-yeongyu/oh-my-openagent) - 여러 모델과 에이전트를 조합해 조사·개발 작업을 수행하는 CLI 에이전트.
+- [Yeachan-Heo/oh-my-claudecode](https://github.com/Yeachan-Heo/oh-my-claudecode) - Claude Code용 팀 중심 멀티 에이전트 오케스트레이션 도구.
+- [mvschwarz/openrig](https://github.com/mvschwarz/openrig) - 역할·공유 맥락·담당 작업을 가진 코딩 에이전트 팀 구성 도구.
+- [stablyai/orca](https://github.com/stablyai/orca) - 데스크톱·모바일·원격 런타임에서 여러 코딩 에이전트를 실행하는 도구.
+- [fujibee/agmsg](https://github.com/fujibee/agmsg) - Bash와 SQLite로 CLI 코딩 에이전트 간 메시지를 주고받는 도구.
+- [openai/codex-plugin-cc](https://github.com/openai/codex-plugin-cc) - Claude Code에서 Codex에 코드 검토나 작업을 위임하는 플러그인.
+- [farion1231/cc-switch](https://github.com/farion1231/cc-switch) - Claude Code·Codex 등 AI 도구의 제공자 설정과 스킬을 관리하는 데스크톱 앱.
+- [eyaltoledano/claude-task-master](https://github.com/eyaltoledano/claude-task-master) - Cursor 등 개발 도구에 연동하는 AI 기반 작업 관리 시스템.
+
+## 에이전트 스킬과 개발 워크플로
+
+- [obra/superpowers](https://github.com/obra/superpowers) - 에이전트 스킬 프레임워크와 소프트웨어 개발 방법론.
+- [mattpocock/skills](https://github.com/mattpocock/skills) - 조합하고 수정해 사용할 수 있는 소프트웨어 엔지니어링용 에이전트 스킬 모음.
+- [affaan-m/ECC](https://github.com/affaan-m/ECC) - 스킬·기억·보안·조사 중심 개발을 결합한 코딩 에이전트 하네스 최적화 도구.
+- [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) - 필요한 코드만 작성하고 과도한 구현을 줄이도록 안내하는 에이전트 스킬.
+- [OthmanAdi/planning-with-files](https://github.com/OthmanAdi/planning-with-files) - 마크다운 파일로 장기 작업 계획과 세션 복구 정보를 유지하는 에이전트 스킬.
+- [aucun6352/project-cheat-sheet](https://github.com/aucun6352/project-cheat-sheet) - 도구 생성·Java 디자인 패턴·헥사고날 아키텍처를 다루는 Claude Code 플러그인 모음.
+- [thedotmack/awesome-claude-code](https://github.com/thedotmack/awesome-claude-code) - Claude Code용 명령·파일·워크플로 자료 모음.
+- [anthropics/knowledge-work-plugins](https://github.com/anthropics/knowledge-work-plugins) - Claude Cowork의 지식 업무를 위한 플러그인 모음.
+- [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) - 에이전트 스킬의 취약점·프롬프트 주입·데이터 유출 위험을 검사하는 보안 스캐너.
+
+## 에이전트 관측과 지식 관리
+
+- [kenn-io/agentsview](https://github.com/kenn-io/agentsview) - 코딩 에이전트 세션 검색·분석·토큰 사용 통계를 제공하는 로컬 우선 도구.
+- [jarrodwatts/claude-hud](https://github.com/jarrodwatts/claude-hud) - 컨텍스트 사용량·실행 도구·에이전트·작업 진행을 표시하는 Claude Code 플러그인.
+- [pixel-agents-hq/pixel-agents](https://github.com/pixel-agents-hq/pixel-agents) - Claude Code 에이전트 활동을 픽셀 사무실로 보여주는 CLI와 VS Code 확장.
+- [cheeseade/lore-wiki](https://github.com/cheeseade/lore-wiki) - Claude Code 대화 세션을 마크다운 지식 위키로 증류·누적하는 플러그인.
+
+## MCP와 LLM 컨텍스트
+
+- [modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers) - Model Context Protocol의 참조 서버 구현 모음.
+- [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) - MCP 서버 자료 모음.
+- [upstash/context7](https://github.com/upstash/context7) - AI 에이전트에 최신 문서를 제공하는 플랫폼과 MCP 서버.
+- [headroomlabs-ai/headroom](https://github.com/headroomlabs-ai/headroom) - LLM 입력 전 도구 출력·로그·파일·RAG 청크를 압축하는 라이브러리와 프록시·MCP 서버.
+- [VectifyAI/PageIndex](https://github.com/VectifyAI/PageIndex) - 벡터 검색 대신 추론 기반 RAG에 사용하는 문서 인덱스.
+- [dair-ai/Prompt-Engineering-Guide](https://github.com/dair-ai/Prompt-Engineering-Guide) - 프롬프트·컨텍스트 엔지니어링과 RAG·AI 에이전트 학습 자료.
+- [Long-night-bebe/Deterministic-Prompt-Protocol](https://github.com/Long-night-bebe/Deterministic-Prompt-Protocol) - 5단계 프롬프트 구조를 제안하는 결정론적 프롬프트 프로토콜.
+
+## AI 디자인과 미디어 제작
+
+- [vercel-labs/json-render](https://github.com/vercel-labs/json-render) - 생성형 UI 프레임워크.
+- [nexu-io/open-design](https://github.com/nexu-io/open-design) - 팀과 AI 에이전트가 프로토타입·웹·이미지·영상 등을 만드는 로컬 우선 디자인 작업 공간.
+- [bitjaru/styleseed](https://github.com/bitjaru/styleseed) - 디자인 판단·팔레트·레퍼런스·UI 검증 워크플로를 제공하는 디자인 에이전트 스킬.
+- [yetone/kill-ai-slop](https://github.com/yetone/kill-ai-slop) - AI 생성 제품의 상투적인 시각·문구 패턴을 찾고 개선하는 가이드와 에이전트 스킬.
+- [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) - HTML과 SVG로 다이어그램을 제작하는 코딩 에이전트용 디자인 스킬.
+- [OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage) - AI 코딩 어시스턴트에 영상 제작 파이프라인·도구·스킬을 제공하는 시스템.
+
+## AI 응용과 모델
+
+- [google-research/timesfm](https://github.com/google-research/timesfm) - 시계열 예측을 위한 사전 학습 기반 모델.
+- [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor) - AI 에이전트와 RAG를 활용하는 개인화 학습 튜터.
+- [ai-job-search-dev/ai-job-search](https://github.com/ai-job-search-dev/ai-job-search) - 채용 공고 평가·이력서 맞춤화·자기소개서·면접 준비를 돕는 Claude Code 기반 프레임워크.
+- [zarazhangrui/follow-builders](https://github.com/zarazhangrui/follow-builders) - X와 YouTube 팟캐스트의 AI 개발자 콘텐츠를 추적하고 요약하는 도구.
+
+## 시스템 설계와 아키텍처
+
+- [ByteByteGoHq/system-design-101](https://github.com/ByteByteGoHq/system-design-101) - 그림과 쉬운 설명으로 배우는 시스템 설계 및 면접 준비 자료.
+- [DovAmir/awesome-design-patterns](https://github.com/DovAmir/awesome-design-patterns) - 소프트웨어와 아키텍처 디자인 패턴 자료 모음.
+- [study8677/awesome-architecture](https://github.com/study8677/awesome-architecture) - 분산 시스템·AI 시스템 설계 튜토리얼과 아키텍처 템플릿·사례 모음.
+- [binhnguyennus/awesome-scalability](https://github.com/binhnguyennus/awesome-scalability) - 대규모 시스템의 확장성·신뢰성·성능 설계 패턴 자료 모음.
+- [mariuszgil/awesome-eventstorming](https://github.com/mariuszgil/awesome-eventstorming) - 이벤트스토밍 관련 글·영상·워크숍 자료 모음.
+- [kgrzybek/modular-monolith-with-ddd](https://github.com/kgrzybek/modular-monolith-with-ddd) - 도메인 주도 설계로 구현한 모듈형 모놀리스 애플리케이션 예제.
+- [Universal-Commerce-Protocol/ucp](https://github.com/Universal-Commerce-Protocol/ucp) - Universal Commerce Protocol의 명세와 문서.
+
+## 인프라와 데이터베이스
+
+- [floci-io/floci](https://github.com/floci-io/floci) - 로컬 개발·테스트용 AWS 서비스 에뮬레이터.
+- [lukas-krecan/ShedLock](https://github.com/lukas-krecan/ShedLock) - 예약 작업을 위한 분산 잠금 라이브러리.
+- [azimuttapp/azimutt](https://github.com/azimuttapp/azimutt) - 데이터베이스 탐색·문서화·최적화를 위한 도구.
+- [SeaQL/sea-orm](https://github.com/SeaQL/sea-orm) - Rust용 관계형 데이터베이스 ORM.
+- [dotenvx/dotenvx](https://github.com/dotenvx/dotenvx) - 환경변수 파일의 암호화와 실행 환경 주입을 지원하는 도구.
+
+## 언어와 애플리케이션 개발
+
+- [vercel-labs/scriptc](https://github.com/vercel-labs/scriptc) - TypeScript 코드를 네이티브 코드로 컴파일하는 컴파일러.
+- [spring-projects/spring-boot](https://github.com/spring-projects/spring-boot) - Spring 기반 애플리케이션과 서비스 구성을 간소화하는 프레임워크.
+- [iluwatar/java-design-patterns](https://github.com/iluwatar/java-design-patterns) - Java로 구현한 디자인 패턴 예제 모음.
+- [xtool-org/xtool](https://github.com/xtool-org/xtool) - Linux·Windows·macOS에서 SwiftPM으로 iOS 앱을 빌드·배포하는 도구.
+- [oovm/dioxus-hooks](https://github.com/oovm/dioxus-hooks) - Dioxus용 훅 모음.
+- [rust-unofficial/awesome-rust](https://github.com/rust-unofficial/awesome-rust) - Rust 코드와 학습·개발 자료 모음.
+- [dinbtechit/vscode-theme](https://github.com/dinbtechit/vscode-theme) - JetBrains IDE용 VS Code 스타일 테마.
+
+## 게임 개발과 스트리밍
+
+- [wnsrn3436/open-game-works-core](https://github.com/wnsrn3436/open-game-works-core) - 미리 구성된 코어 위에서 AI 에이전트의 서버·클라이언트 게임 개발을 돕는 하네스.
+- [gamedev-skills/awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) - Godot·Unity·Unreal 등 게임 엔진별 AI 코딩 에이전트 스킬 모음.
+- [Coding-Solo/godot-mcp](https://github.com/Coding-Solo/godot-mcp) - Godot 편집기 실행·프로젝트 실행·디버그 출력 수집을 지원하는 MCP 서버.
+- [Mugen87/yuka](https://github.com/Mugen87/yuka) - 게임 AI 개발을 위한 JavaScript 라이브러리.
+- [SunshineStream/Sunshine](https://github.com/SunshineStream/Sunshine) - Moonlight 클라이언트에 게임을 스트리밍하는 셀프호스팅 호스트.
+
+## 셀프호스팅과 개인 생활 도구
+
+- [gethomepage/homepage](https://github.com/gethomepage/homepage) - Docker와 서비스 API를 연동하는 맞춤형 시작 페이지·대시보드.
+- [pixelspark/sushitrain](https://github.com/pixelspark/sushitrain) - Syncthing으로 기기 간 파일을 동기화하는 iOS 앱.
+- [dani-garcia/vaultwarden](https://github.com/dani-garcia/vaultwarden) - Rust로 작성한 비공식 Bitwarden 호환 서버.
+- [firefly-iii/firefly-iii](https://github.com/firefly-iii/firefly-iii) - 개인 재무 관리 도구.
+- [actualbudget/actual](https://github.com/actualbudget/actual) - 로컬 우선 개인 재무·예산 관리 앱.
+- [MBombeck/HealthLog](https://github.com/MBombeck/HealthLog) - 체중·혈압·혈당·수면·복약 등을 기록하는 셀프호스팅 건강 관리 PWA.
+- [MBombeck/healthlog-iOS](https://github.com/MBombeck/healthlog-iOS) - 자체 HealthLog 서버와 연동하고 Apple Health 양방향 동기화를 지원하는 iPhone·Apple Watch 앱.
+
+## 학습 자료와 문서 변환
+
+- [amitshekhariitbhu/ai-engineering-interview-questions](https://github.com/amitshekhariitbhu/ai-engineering-interview-questions) - AI 엔지니어링 면접 질문과 답변 모음.
+- [bregman-arie/devops-exercises](https://github.com/bregman-arie/devops-exercises) - Linux·클라우드·컨테이너·네트워크 등을 다루는 DevOps 연습 및 면접 질문 모음.
+- [nilbuild/developer-roadmap](https://github.com/nilbuild/developer-roadmap) - 개발 분야별 대화형 로드맵·가이드·교육 콘텐츠.
+- [codecrafters-io/build-your-own-x](https://github.com/codecrafters-io/build-your-own-x) - 기술을 직접 구현하며 프로그래밍을 배우는 튜토리얼 모음.
+- [GorvGoyl/Clone-Wars](https://github.com/GorvGoyl/Clone-Wars) - 유명 서비스의 오픈소스 클론과 소스 코드·데모·기술 스택 자료 모음.
+- [liquidslr/leetcode-company-wise-problems](https://github.com/liquidslr/leetcode-company-wise-problems) - LeetCode 기업 태그를 기준으로 정리한 기업별 코딩 문제 목록.
+- [microsoft/markitdown](https://github.com/microsoft/markitdown) - 파일과 Office 문서를 마크다운으로 변환하는 Python 도구.
