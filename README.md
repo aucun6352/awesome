@@ -25,6 +25,7 @@
 - [thedotmack/awesome-claude-code](https://github.com/thedotmack/awesome-claude-code) - Claude Code용 명령·파일·워크플로 자료 모음.
 - [anthropics/knowledge-work-plugins](https://github.com/anthropics/knowledge-work-plugins) - Claude Cowork의 지식 업무를 위한 플러그인 모음.
 - [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) - 에이전트 스킬의 취약점·프롬프트 주입·데이터 유출 위험을 검사하는 보안 스캐너.
+- [GoogleChrome/modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance) - 코딩 에이전트에 최신 웹 플랫폼 활용법·모범 사례·브라우저 호환성 정보를 제공하는 스킬과 CLI.
 
 ## 에이전트 관측과 지식 관리
 
