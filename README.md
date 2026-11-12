@@ -25,6 +25,7 @@
 - [thedotmack/awesome-claude-code](https://github.com/thedotmack/awesome-claude-code) - Claude Code용 명령·파일·워크플로 자료 모음.
 - [anthropics/knowledge-work-plugins](https://github.com/anthropics/knowledge-work-plugins) - Claude Cowork의 지식 업무를 위한 플러그인 모음.
 - [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) - 에이전트 스킬의 취약점·프롬프트 주입·데이터 유출 위험을 검사하는 보안 스캐너.
+- [openai/codex-security](https://github.com/openai/codex-security) - 코드 취약점 탐색·검증·수정 패치 생성을 지원하는 CLI와 TypeScript SDK.
 - [GoogleChrome/modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance) - 코딩 에이전트에 최신 웹 플랫폼 활용법·모범 사례·브라우저 호환성 정보를 제공하는 스킬과 CLI.
 
 ## 에이전트 관측과 지식 관리
@@ -43,6 +44,10 @@
 - [VectifyAI/PageIndex](https://github.com/VectifyAI/PageIndex) - 벡터 검색 대신 추론 기반 RAG에 사용하는 문서 인덱스.
 - [dair-ai/Prompt-Engineering-Guide](https://github.com/dair-ai/Prompt-Engineering-Guide) - 프롬프트·컨텍스트 엔지니어링과 RAG·AI 에이전트 학습 자료.
 - [Long-night-bebe/Deterministic-Prompt-Protocol](https://github.com/Long-night-bebe/Deterministic-Prompt-Protocol) - 5단계 프롬프트 구조를 제안하는 결정론적 프롬프트 프로토콜.
+
+## 브라우저 자동화
+
+- [h4ckf0r0day/obscura](https://github.com/h4ckf0r0day/obscura) - 웹 수집과 AI 에이전트 자동화를 위한 Rust 기반 헤드리스 브라우저 엔진.
 
 ## AI 디자인과 미디어 제작
 
