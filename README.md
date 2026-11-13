@@ -27,6 +27,7 @@
 - [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) - 에이전트 스킬의 취약점·프롬프트 주입·데이터 유출 위험을 검사하는 보안 스캐너.
 - [openai/codex-security](https://github.com/openai/codex-security) - 코드 취약점 탐색·검증·수정 패치 생성을 지원하는 CLI와 TypeScript SDK.
 - [GoogleChrome/modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance) - 코딩 에이전트에 최신 웹 플랫폼 활용법·모범 사례·브라우저 호환성 정보를 제공하는 스킬과 CLI.
+- [alibaba/open-code-review](https://github.com/alibaba/open-code-review) - 파일 선택·규칙 매칭과 LLM 에이전트를 결합해 Git 변경사항과 파일을 검토하는 코드 리뷰 CLI.
 
 ## 에이전트 관측과 지식 관리
 
@@ -85,6 +86,8 @@
 
 ## 언어와 애플리케이션 개발
 
+- [vercel-labs/ui](https://github.com/vercel-labs/ui) - 여러 웹 프레임워크에서 키보드 탐색·포커스·선택·ARIA 동작을 조합하는 UI 라이브러리.
+- [dream-num/univer](https://github.com/dream-num/univer) - 스프레드시트·문서 편집과 수식 계산을 애플리케이션에 내장하는 확장형 Office SDK.
 - [vercel-labs/scriptc](https://github.com/vercel-labs/scriptc) - TypeScript 코드를 네이티브 코드로 컴파일하는 컴파일러.
 - [spring-projects/spring-boot](https://github.com/spring-projects/spring-boot) - Spring 기반 애플리케이션과 서비스 구성을 간소화하는 프레임워크.
 - [iluwatar/java-design-patterns](https://github.com/iluwatar/java-design-patterns) - Java로 구현한 디자인 패턴 예제 모음.
