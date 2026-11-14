@@ -83,6 +83,7 @@
 - [azimuttapp/azimutt](https://github.com/azimuttapp/azimutt) - 데이터베이스 탐색·문서화·최적화를 위한 도구.
 - [SeaQL/sea-orm](https://github.com/SeaQL/sea-orm) - Rust용 관계형 데이터베이스 ORM.
 - [dotenvx/dotenvx](https://github.com/dotenvx/dotenvx) - 환경변수 파일의 암호화와 실행 환경 주입을 지원하는 도구.
+- [louislam/uptime-kuma](https://github.com/louislam/uptime-kuma) - HTTP·TCP·DNS·Docker 서비스의 가동 상태를 감시하고 알림과 상태 페이지를 제공하는 셀프호스팅 모니터링 도구.
 
 ## 언어와 애플리케이션 개발
 
