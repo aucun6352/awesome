@@ -48,6 +48,7 @@
 
 ## 브라우저 자동화
 
+- [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) - 코딩 에이전트에 Chrome 브라우저 제어·디버깅·성능 분석을 제공하는 MCP 서버와 CLI.
 - [h4ckf0r0day/obscura](https://github.com/h4ckf0r0day/obscura) - 웹 수집과 AI 에이전트 자동화를 위한 Rust 기반 헤드리스 브라우저 엔진.
 
 ## AI 디자인과 미디어 제작
