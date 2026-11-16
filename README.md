@@ -25,6 +25,7 @@
 - [thedotmack/awesome-claude-code](https://github.com/thedotmack/awesome-claude-code) - Claude Code용 명령·파일·워크플로 자료 모음.
 - [anthropics/knowledge-work-plugins](https://github.com/anthropics/knowledge-work-plugins) - Claude Cowork의 지식 업무를 위한 플러그인 모음.
 - [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) - 에이전트 스킬의 취약점·프롬프트 주입·데이터 유출 위험을 검사하는 보안 스캐너.
+- [NVIDIA/SkillEvaluator](https://github.com/NVIDIA/SkillEvaluator) - 에이전트 스킬의 정적 품질·의미 중복을 검사하고 스킬 유무에 따른 작업 결과를 비교하는 평가 프레임워크.
 - [openai/codex-security](https://github.com/openai/codex-security) - 코드 취약점 탐색·검증·수정 패치 생성을 지원하는 CLI와 TypeScript SDK.
 - [GoogleChrome/modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance) - 코딩 에이전트에 최신 웹 플랫폼 활용법·모범 사례·브라우저 호환성 정보를 제공하는 스킬과 CLI.
 - [alibaba/open-code-review](https://github.com/alibaba/open-code-review) - 파일 선택·규칙 매칭과 LLM 에이전트를 결합해 Git 변경사항과 파일을 검토하는 코드 리뷰 CLI.
@@ -34,6 +35,7 @@
 - [kenn-io/agentsview](https://github.com/kenn-io/agentsview) - 코딩 에이전트 세션 검색·분석·토큰 사용 통계를 제공하는 로컬 우선 도구.
 - [jarrodwatts/claude-hud](https://github.com/jarrodwatts/claude-hud) - 컨텍스트 사용량·실행 도구·에이전트·작업 진행을 표시하는 Claude Code 플러그인.
 - [pixel-agents-hq/pixel-agents](https://github.com/pixel-agents-hq/pixel-agents) - Claude Code 에이전트 활동을 픽셀 사무실로 보여주는 CLI와 VS Code 확장.
+- [leeiopd/orca-rpg-theme](https://github.com/leeiopd/orca-rpg-theme) - Orca용 16비트 RPG 픽셀 테마와 에이전트를 파티원으로 보여주는 패널 플러그인.
 - [cheeseade/lore-wiki](https://github.com/cheeseade/lore-wiki) - Claude Code 대화 세션을 마크다운 지식 위키로 증류·누적하는 플러그인.
 
 ## MCP와 LLM 컨텍스트
@@ -89,6 +91,7 @@
 ## 언어와 애플리케이션 개발
 
 - [vercel-labs/ui](https://github.com/vercel-labs/ui) - 여러 웹 프레임워크에서 키보드 탐색·포커스·선택·ARIA 동작을 조합하는 UI 라이브러리.
+- [meta/astryx](https://github.com/meta/astryx) - React 컴포넌트·맞춤형 테마·템플릿과 개발자·AI 에이전트용 CLI를 제공하는 디자인 시스템.
 - [dream-num/univer](https://github.com/dream-num/univer) - 스프레드시트·문서 편집과 수식 계산을 애플리케이션에 내장하는 확장형 Office SDK.
 - [vercel-labs/scriptc](https://github.com/vercel-labs/scriptc) - TypeScript 코드를 네이티브 코드로 컴파일하는 컴파일러.
 - [spring-projects/spring-boot](https://github.com/spring-projects/spring-boot) - Spring 기반 애플리케이션과 서비스 구성을 간소화하는 프레임워크.
