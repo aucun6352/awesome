@@ -41,6 +41,7 @@
 ## MCP와 LLM 컨텍스트
 
 - [modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers) - Model Context Protocol의 참조 서버 구현 모음.
+- [ag-ui-protocol/ag-ui](https://github.com/ag-ui-protocol/ag-ui) - AI 에이전트와 사용자 앱 사이의 양방향 이벤트 통신을 표준화하는 프로토콜과 SDK.
 - [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) - MCP 서버 자료 모음.
 - [upstash/context7](https://github.com/upstash/context7) - AI 에이전트에 최신 문서를 제공하는 플랫폼과 MCP 서버.
 - [headroomlabs-ai/headroom](https://github.com/headroomlabs-ai/headroom) - LLM 입력 전 도구 출력·로그·파일·RAG 청크를 압축하는 라이브러리와 프록시·MCP 서버.
@@ -72,6 +73,7 @@
 ## 시스템 설계와 아키텍처
 
 - [ByteByteGoHq/system-design-101](https://github.com/ByteByteGoHq/system-design-101) - 그림과 쉬운 설명으로 배우는 시스템 설계 및 면접 준비 자료.
+- [JoaoGeraldes/system-design-playground](https://github.com/JoaoGeraldes/system-design-playground) - 보드에서 시스템을 설계하고 사용자 부하에 따른 병목을 시뮬레이션하는 학습 도구.
 - [DovAmir/awesome-design-patterns](https://github.com/DovAmir/awesome-design-patterns) - 소프트웨어와 아키텍처 디자인 패턴 자료 모음.
 - [study8677/awesome-architecture](https://github.com/study8677/awesome-architecture) - 분산 시스템·AI 시스템 설계 튜토리얼과 아키텍처 템플릿·사례 모음.
 - [binhnguyennus/awesome-scalability](https://github.com/binhnguyennus/awesome-scalability) - 대규모 시스템의 확장성·신뢰성·성능 설계 패턴 자료 모음.
@@ -82,6 +84,8 @@
 ## 인프라와 데이터베이스
 
 - [floci-io/floci](https://github.com/floci-io/floci) - 로컬 개발·테스트용 AWS 서비스 에뮬레이터.
+- [aws/aws-emulator](https://github.com/aws/aws-emulator) - AWS 계정 없이 로컬·CI 환경에서 AWS API를 에뮬레이션하는 개발·테스트 도구.
+- [getarcaneapp/arcane](https://github.com/getarcaneapp/arcane) - Docker 관리를 위한 웹 인터페이스.
 - [lukas-krecan/ShedLock](https://github.com/lukas-krecan/ShedLock) - 예약 작업을 위한 분산 잠금 라이브러리.
 - [azimuttapp/azimutt](https://github.com/azimuttapp/azimutt) - 데이터베이스 탐색·문서화·최적화를 위한 도구.
 - [SeaQL/sea-orm](https://github.com/SeaQL/sea-orm) - Rust용 관계형 데이터베이스 ORM.
