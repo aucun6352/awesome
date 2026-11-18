@@ -9,6 +9,7 @@
 - [Yeachan-Heo/oh-my-claudecode](https://github.com/Yeachan-Heo/oh-my-claudecode) - Claude Code용 팀 중심 멀티 에이전트 오케스트레이션 도구.
 - [mvschwarz/openrig](https://github.com/mvschwarz/openrig) - 역할·공유 맥락·담당 작업을 가진 코딩 에이전트 팀 구성 도구.
 - [stablyai/orca](https://github.com/stablyai/orca) - 데스크톱·모바일·원격 런타임에서 여러 코딩 에이전트를 실행하는 도구.
+- [Tencent/LoopForge](https://github.com/Tencent/LoopForge) - Docker 샌드박스에서 코딩 에이전트·스크립트·사람 승인 단계를 조합하는 셀프호스팅 워크플로 도구.
 - [fujibee/agmsg](https://github.com/fujibee/agmsg) - Bash와 SQLite로 CLI 코딩 에이전트 간 메시지를 주고받는 도구.
 - [openai/codex-plugin-cc](https://github.com/openai/codex-plugin-cc) - Claude Code에서 Codex에 코드 검토나 작업을 위임하는 플러그인.
 - [farion1231/cc-switch](https://github.com/farion1231/cc-switch) - Claude Code·Codex 등 AI 도구의 제공자 설정과 스킬을 관리하는 데스크톱 앱.
@@ -98,6 +99,8 @@
 - [meta/astryx](https://github.com/meta/astryx) - React 컴포넌트·맞춤형 테마·템플릿과 개발자·AI 에이전트용 CLI를 제공하는 디자인 시스템.
 - [dream-num/univer](https://github.com/dream-num/univer) - 스프레드시트·문서 편집과 수식 계산을 애플리케이션에 내장하는 확장형 Office SDK.
 - [vercel-labs/scriptc](https://github.com/vercel-labs/scriptc) - TypeScript 코드를 네이티브 코드로 컴파일하는 컴파일러.
+- [interfere-inc/landmines](https://github.com/interfere-inc/landmines) - 테스트의 고정 대기·재시도 등 불안정성을 가리는 패턴을 검사하는 Oxlint 규칙 모음.
+- [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) - 기존 프로그램의 동작을 기록하고 재생해 Rust로 단계적으로 이식할 때 결과를 비교하는 도구.
 - [spring-projects/spring-boot](https://github.com/spring-projects/spring-boot) - Spring 기반 애플리케이션과 서비스 구성을 간소화하는 프레임워크.
 - [iluwatar/java-design-patterns](https://github.com/iluwatar/java-design-patterns) - Java로 구현한 디자인 패턴 예제 모음.
 - [xtool-org/xtool](https://github.com/xtool-org/xtool) - Linux·Windows·macOS에서 SwiftPM으로 iOS 앱을 빌드·배포하는 도구.
