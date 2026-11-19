@@ -49,6 +49,8 @@
 - [VectifyAI/PageIndex](https://github.com/VectifyAI/PageIndex) - 벡터 검색 대신 추론 기반 RAG에 사용하는 문서 인덱스.
 - [dair-ai/Prompt-Engineering-Guide](https://github.com/dair-ai/Prompt-Engineering-Guide) - 프롬프트·컨텍스트 엔지니어링과 RAG·AI 에이전트 학습 자료.
 - [Long-night-bebe/Deterministic-Prompt-Protocol](https://github.com/Long-night-bebe/Deterministic-Prompt-Protocol) - 5단계 프롬프트 구조를 제안하는 결정론적 프롬프트 프로토콜.
+- [aoci-spec/aoci-code](https://github.com/aoci-spec/aoci-code) - 코드베이스와 데이터베이스 스키마의 인덱스를 Git으로 관리하고 에이전트에 제공하는 로컬 MCP 서버와 CLI.
+- [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) - 웹페이지를 수집해 마크다운으로 변환하며 로컬 API와 MCP 서버를 제공하는 도구.
 
 ## 브라우저 자동화
 
@@ -91,6 +93,7 @@
 - [azimuttapp/azimutt](https://github.com/azimuttapp/azimutt) - 데이터베이스 탐색·문서화·최적화를 위한 도구.
 - [SeaQL/sea-orm](https://github.com/SeaQL/sea-orm) - Rust용 관계형 데이터베이스 ORM.
 - [dotenvx/dotenvx](https://github.com/dotenvx/dotenvx) - 환경변수 파일의 암호화와 실행 환경 주입을 지원하는 도구.
+- [bitwarden/agent-access](https://github.com/bitwarden/agent-access) - 비밀번호 저장소 전체를 노출하지 않고 원격 시스템에 필요한 자격증명을 전달하는 프로토콜과 CLI·SDK.
 - [louislam/uptime-kuma](https://github.com/louislam/uptime-kuma) - HTTP·TCP·DNS·Docker 서비스의 가동 상태를 감시하고 알림과 상태 페이지를 제공하는 셀프호스팅 모니터링 도구.
 
 ## 언어와 애플리케이션 개발
