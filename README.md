@@ -72,6 +72,7 @@
 - [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor) - AI 에이전트와 RAG를 활용하는 개인화 학습 튜터.
 - [ai-job-search-dev/ai-job-search](https://github.com/ai-job-search-dev/ai-job-search) - 채용 공고 평가·이력서 맞춤화·자기소개서·면접 준비를 돕는 Claude Code 기반 프레임워크.
 - [zarazhangrui/follow-builders](https://github.com/zarazhangrui/follow-builders) - X와 YouTube 팟캐스트의 AI 개발자 콘텐츠를 추적하고 요약하는 도구.
+- [simplexai-labs/linger](https://github.com/simplexai-labs/linger) - 로컬 LLM 추론과 검색 가능한 개인 위키를 결합한 데스크톱 AI 에이전트.
 
 ## 시스템 설계와 아키텍처
 
@@ -95,6 +96,7 @@
 - [dotenvx/dotenvx](https://github.com/dotenvx/dotenvx) - 환경변수 파일의 암호화와 실행 환경 주입을 지원하는 도구.
 - [bitwarden/agent-access](https://github.com/bitwarden/agent-access) - 비밀번호 저장소 전체를 노출하지 않고 원격 시스템에 필요한 자격증명을 전달하는 프로토콜과 CLI·SDK.
 - [louislam/uptime-kuma](https://github.com/louislam/uptime-kuma) - HTTP·TCP·DNS·Docker 서비스의 가동 상태를 감시하고 알림과 상태 페이지를 제공하는 셀프호스팅 모니터링 도구.
+- [imxieyi/Kernarium](https://github.com/imxieyi/Kernarium) - iOS에서 User-mode Linux 커널을 네이티브로 실행하고 사용자 공간 프로그램을 에뮬레이션하는 런타임.
 
 ## 언어와 애플리케이션 개발
 
