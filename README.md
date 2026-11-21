@@ -30,6 +30,7 @@
 - [openai/codex-security](https://github.com/openai/codex-security) - 코드 취약점 탐색·검증·수정 패치 생성을 지원하는 CLI와 TypeScript SDK.
 - [GoogleChrome/modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance) - 코딩 에이전트에 최신 웹 플랫폼 활용법·모범 사례·브라우저 호환성 정보를 제공하는 스킬과 CLI.
 - [alibaba/open-code-review](https://github.com/alibaba/open-code-review) - 파일 선택·규칙 매칭과 LLM 에이전트를 결합해 Git 변경사항과 파일을 검토하는 코드 리뷰 CLI.
+- [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) - 기존 소프트웨어를 AI 에이전트가 조작할 수 있도록 CLI를 생성하는 플러그인과 스킬.
 
 ## 에이전트 관측과 지식 관리
 
@@ -97,6 +98,8 @@
 - [bitwarden/agent-access](https://github.com/bitwarden/agent-access) - 비밀번호 저장소 전체를 노출하지 않고 원격 시스템에 필요한 자격증명을 전달하는 프로토콜과 CLI·SDK.
 - [louislam/uptime-kuma](https://github.com/louislam/uptime-kuma) - HTTP·TCP·DNS·Docker 서비스의 가동 상태를 감시하고 알림과 상태 페이지를 제공하는 셀프호스팅 모니터링 도구.
 - [imxieyi/Kernarium](https://github.com/imxieyi/Kernarium) - iOS에서 User-mode Linux 커널을 네이티브로 실행하고 사용자 공간 프로그램을 에뮬레이션하는 런타임.
+- [Flagsmith/flagsmith](https://github.com/Flagsmith/flagsmith) - 기능 플래그·원격 설정·A/B 테스트를 관리하는 셀프호스팅 가능 플랫폼.
+- [rustrak/rustrak](https://github.com/rustrak/rustrak) - Sentry SDK와 호환되며 오류·성능·로그·AI 에이전트 트레이스를 수집하는 셀프호스팅 관측 도구.
 
 ## 언어와 애플리케이션 개발
 
