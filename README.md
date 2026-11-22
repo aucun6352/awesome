@@ -14,6 +14,7 @@
 - [openai/codex-plugin-cc](https://github.com/openai/codex-plugin-cc) - Claude Code에서 Codex에 코드 검토나 작업을 위임하는 플러그인.
 - [farion1231/cc-switch](https://github.com/farion1231/cc-switch) - Claude Code·Codex 등 AI 도구의 제공자 설정과 스킬을 관리하는 데스크톱 앱.
 - [eyaltoledano/claude-task-master](https://github.com/eyaltoledano/claude-task-master) - Cursor 등 개발 도구에 연동하는 AI 기반 작업 관리 시스템.
+- [diggerhq/opencomputer](https://github.com/diggerhq/opencomputer) - Slack에서 작업을 받아 별도 실행 환경에서 코드를 수정하고 PR을 만드는 셀프호스팅 코딩 에이전트.
 
 ## 에이전트 스킬과 개발 워크플로
 
@@ -61,6 +62,7 @@
 ## AI 디자인과 미디어 제작
 
 - [vercel-labs/json-render](https://github.com/vercel-labs/json-render) - 생성형 UI 프레임워크.
+- [a2ui-project/a2ui](https://github.com/a2ui-project/a2ui) - 에이전트가 보낸 화면 구성 데이터를 웹·모바일 앱의 자체 컴포넌트로 렌더링하는 프로토콜과 SDK.
 - [nexu-io/open-design](https://github.com/nexu-io/open-design) - 팀과 AI 에이전트가 프로토타입·웹·이미지·영상 등을 만드는 로컬 우선 디자인 작업 공간.
 - [bitjaru/styleseed](https://github.com/bitjaru/styleseed) - 디자인 판단·팔레트·레퍼런스·UI 검증 워크플로를 제공하는 디자인 에이전트 스킬.
 - [yetone/kill-ai-slop](https://github.com/yetone/kill-ai-slop) - AI 생성 제품의 상투적인 시각·문구 패턴을 찾고 개선하는 가이드와 에이전트 스킬.
