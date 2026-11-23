@@ -53,6 +53,7 @@
 - [Long-night-bebe/Deterministic-Prompt-Protocol](https://github.com/Long-night-bebe/Deterministic-Prompt-Protocol) - 5단계 프롬프트 구조를 제안하는 결정론적 프롬프트 프로토콜.
 - [aoci-spec/aoci-code](https://github.com/aoci-spec/aoci-code) - 코드베이스와 데이터베이스 스키마의 인덱스를 Git으로 관리하고 에이전트에 제공하는 로컬 MCP 서버와 CLI.
 - [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) - 웹페이지를 수집해 마크다운으로 변환하며 로컬 API와 MCP 서버를 제공하는 도구.
+- [maximhq/bifrost](https://github.com/maximhq/bifrost) - 여러 LLM 제공자를 OpenAI 호환 API로 연결하고 장애 시 대체 모델 전환·부하 분산·의미 기반 캐싱을 지원하는 게이트웨이.
 
 ## 브라우저 자동화
 
@@ -102,6 +103,7 @@
 - [imxieyi/Kernarium](https://github.com/imxieyi/Kernarium) - iOS에서 User-mode Linux 커널을 네이티브로 실행하고 사용자 공간 프로그램을 에뮬레이션하는 런타임.
 - [Flagsmith/flagsmith](https://github.com/Flagsmith/flagsmith) - 기능 플래그·원격 설정·A/B 테스트를 관리하는 셀프호스팅 가능 플랫폼.
 - [rustrak/rustrak](https://github.com/rustrak/rustrak) - Sentry SDK와 호환되며 오류·성능·로그·AI 에이전트 트레이스를 수집하는 셀프호스팅 관측 도구.
+- [liweiyi88/onedump](https://github.com/liweiyi88/onedump) - MySQL·PostgreSQL 백업 및 복원과 로컬·S3·SFTP 등 여러 저장 위치를 지원하는 도구.
 
 ## 언어와 애플리케이션 개발
 
