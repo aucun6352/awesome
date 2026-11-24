@@ -54,6 +54,7 @@
 - [aoci-spec/aoci-code](https://github.com/aoci-spec/aoci-code) - 코드베이스와 데이터베이스 스키마의 인덱스를 Git으로 관리하고 에이전트에 제공하는 로컬 MCP 서버와 CLI.
 - [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) - 웹페이지를 수집해 마크다운으로 변환하며 로컬 API와 MCP 서버를 제공하는 도구.
 - [maximhq/bifrost](https://github.com/maximhq/bifrost) - 여러 LLM 제공자를 OpenAI 호환 API로 연결하고 장애 시 대체 모델 전환·부하 분산·의미 기반 캐싱을 지원하는 게이트웨이.
+- [google-gemini/gemini-api-cli](https://github.com/google-gemini/gemini-api-cli) - 셸에서 Gemini API의 파일 분석·미디어 생성·관리형 에이전트 기능을 호출하는 실험적 CLI.
 
 ## 브라우저 자동화
 
@@ -116,6 +117,7 @@
 - [spring-projects/spring-boot](https://github.com/spring-projects/spring-boot) - Spring 기반 애플리케이션과 서비스 구성을 간소화하는 프레임워크.
 - [iluwatar/java-design-patterns](https://github.com/iluwatar/java-design-patterns) - Java로 구현한 디자인 패턴 예제 모음.
 - [xtool-org/xtool](https://github.com/xtool-org/xtool) - Linux·Windows·macOS에서 SwiftPM으로 iOS 앱을 빌드·배포하는 도구.
+- [Developing-Gamer/agent-sim](https://github.com/Developing-Gamer/agent-sim) - Linux의 x86Sim 기반 iOS 시뮬레이터에서 앱을 설치하고 화면을 읽거나 조작하는 테스트용 CLI와 MCP 서버.
 - [oovm/dioxus-hooks](https://github.com/oovm/dioxus-hooks) - Dioxus용 훅 모음.
 - [rust-unofficial/awesome-rust](https://github.com/rust-unofficial/awesome-rust) - Rust 코드와 학습·개발 자료 모음.
 - [dinbtechit/vscode-theme](https://github.com/dinbtechit/vscode-theme) - JetBrains IDE용 VS Code 스타일 테마.
@@ -137,6 +139,7 @@
 - [actualbudget/actual](https://github.com/actualbudget/actual) - 로컬 우선 개인 재무·예산 관리 앱.
 - [MBombeck/HealthLog](https://github.com/MBombeck/HealthLog) - 체중·혈압·혈당·수면·복약 등을 기록하는 셀프호스팅 건강 관리 PWA.
 - [MBombeck/healthlog-iOS](https://github.com/MBombeck/healthlog-iOS) - 자체 HealthLog 서버와 연동하고 Apple Health 양방향 동기화를 지원하는 iPhone·Apple Watch 앱.
+- [NYLLON-SOFTWARE/SignuDoc](https://github.com/NYLLON-SOFTWARE/SignuDoc) - PDF 서명 요청을 이메일로 보내고 서명 진행 상태를 추적하는 전자서명 플랫폼.
 
 ## 학습 자료와 문서 변환
 
