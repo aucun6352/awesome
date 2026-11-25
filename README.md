@@ -52,6 +52,7 @@
 - [dair-ai/Prompt-Engineering-Guide](https://github.com/dair-ai/Prompt-Engineering-Guide) - 프롬프트·컨텍스트 엔지니어링과 RAG·AI 에이전트 학습 자료.
 - [Long-night-bebe/Deterministic-Prompt-Protocol](https://github.com/Long-night-bebe/Deterministic-Prompt-Protocol) - 5단계 프롬프트 구조를 제안하는 결정론적 프롬프트 프로토콜.
 - [aoci-spec/aoci-code](https://github.com/aoci-spec/aoci-code) - 코드베이스와 데이터베이스 스키마의 인덱스를 Git으로 관리하고 에이전트에 제공하는 로컬 MCP 서버와 CLI.
+- [xerj-org/xerj](https://github.com/xerj-org/xerj) - 코드·문서를 색인하고 키워드·벡터·하이브리드 검색을 제공하는 Rust 검색 엔진과 MCP 서버.
 - [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) - 웹페이지를 수집해 마크다운으로 변환하며 로컬 API와 MCP 서버를 제공하는 도구.
 - [maximhq/bifrost](https://github.com/maximhq/bifrost) - 여러 LLM 제공자를 OpenAI 호환 API로 연결하고 장애 시 대체 모델 전환·부하 분산·의미 기반 캐싱을 지원하는 게이트웨이.
 - [google-gemini/gemini-api-cli](https://github.com/google-gemini/gemini-api-cli) - 셸에서 Gemini API의 파일 분석·미디어 생성·관리형 에이전트 기능을 호출하는 실험적 CLI.
