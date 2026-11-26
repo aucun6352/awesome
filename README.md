@@ -71,6 +71,7 @@
 - [yetone/kill-ai-slop](https://github.com/yetone/kill-ai-slop) - AI 생성 제품의 상투적인 시각·문구 패턴을 찾고 개선하는 가이드와 에이전트 스킬.
 - [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) - HTML과 SVG로 다이어그램을 제작하는 코딩 에이전트용 디자인 스킬.
 - [OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage) - AI 코딩 어시스턴트에 영상 제작 파이프라인·도구·스킬을 제공하는 시스템.
+- [jub0t/Concat](https://github.com/jub0t/Concat) - MCP와 JSON-RPC로 편집을 자동화할 수 있는 로컬 영상 편집기.
 
 ## AI 응용과 모델
 
@@ -79,6 +80,7 @@
 - [ai-job-search-dev/ai-job-search](https://github.com/ai-job-search-dev/ai-job-search) - 채용 공고 평가·이력서 맞춤화·자기소개서·면접 준비를 돕는 Claude Code 기반 프레임워크.
 - [zarazhangrui/follow-builders](https://github.com/zarazhangrui/follow-builders) - X와 YouTube 팟캐스트의 AI 개발자 콘텐츠를 추적하고 요약하는 도구.
 - [simplexai-labs/linger](https://github.com/simplexai-labs/linger) - 로컬 LLM 추론과 검색 가능한 개인 위키를 결합한 데스크톱 AI 에이전트.
+- [opensetlabs/openset-llm](https://github.com/opensetlabs/openset-llm) - x86-64 CPU에서 GPU 없이 LLM을 실행하고 OpenAI 호환 API를 제공하는 추론 엔진.
 
 ## 시스템 설계와 아키텍처
 
