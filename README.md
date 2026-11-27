@@ -32,6 +32,7 @@
 - [GoogleChrome/modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance) - 코딩 에이전트에 최신 웹 플랫폼 활용법·모범 사례·브라우저 호환성 정보를 제공하는 스킬과 CLI.
 - [alibaba/open-code-review](https://github.com/alibaba/open-code-review) - 파일 선택·규칙 매칭과 LLM 에이전트를 결합해 Git 변경사항과 파일을 검토하는 코드 리뷰 CLI.
 - [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) - 기존 소프트웨어를 AI 에이전트가 조작할 수 있도록 CLI를 생성하는 플러그인과 스킬.
+- [github/spec-kit](https://github.com/github/spec-kit) - 기능 명세를 구현 계획과 작업 목록으로 구체화하는 코딩 에이전트용 CLI와 템플릿.
 
 ## 에이전트 관측과 지식 관리
 
@@ -56,6 +57,7 @@
 - [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) - 웹페이지를 수집해 마크다운으로 변환하며 로컬 API와 MCP 서버를 제공하는 도구.
 - [maximhq/bifrost](https://github.com/maximhq/bifrost) - 여러 LLM 제공자를 OpenAI 호환 API로 연결하고 장애 시 대체 모델 전환·부하 분산·의미 기반 캐싱을 지원하는 게이트웨이.
 - [google-gemini/gemini-api-cli](https://github.com/google-gemini/gemini-api-cli) - 셸에서 Gemini API의 파일 분석·미디어 생성·관리형 에이전트 기능을 호출하는 실험적 CLI.
+- [NVIDIA/auto-ontology](https://github.com/NVIDIA/auto-ontology) - 데이터 메타데이터에서 온톨로지를 생성하고 MCP로 에이전트에 제공하는 Python 라이브러리.
 
 ## 브라우저 자동화
 
