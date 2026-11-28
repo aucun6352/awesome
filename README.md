@@ -5,6 +5,7 @@
 ## AI 코딩 에이전트와 오케스트레이션
 
 - [anomalyco/opencode](https://github.com/anomalyco/opencode) - 오픈소스 AI 코딩 에이전트.
+- [anomalyco/opencode-rune](https://github.com/anomalyco/opencode-rune) - Rune 엔진을 기반으로 Rust로 구현한 OpenCode 데스크톱 클라이언트.
 - [code-yeongyu/oh-my-openagent](https://github.com/code-yeongyu/oh-my-openagent) - 여러 모델과 에이전트를 조합해 조사·개발 작업을 수행하는 CLI 에이전트.
 - [Yeachan-Heo/oh-my-claudecode](https://github.com/Yeachan-Heo/oh-my-claudecode) - Claude Code용 팀 중심 멀티 에이전트 오케스트레이션 도구.
 - [mvschwarz/openrig](https://github.com/mvschwarz/openrig) - 역할·공유 맥락·담당 작업을 가진 코딩 에이전트 팀 구성 도구.
@@ -33,6 +34,7 @@
 - [alibaba/open-code-review](https://github.com/alibaba/open-code-review) - 파일 선택·규칙 매칭과 LLM 에이전트를 결합해 Git 변경사항과 파일을 검토하는 코드 리뷰 CLI.
 - [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) - 기존 소프트웨어를 AI 에이전트가 조작할 수 있도록 CLI를 생성하는 플러그인과 스킬.
 - [github/spec-kit](https://github.com/github/spec-kit) - 기능 명세를 구현 계획과 작업 목록으로 구체화하는 코딩 에이전트용 CLI와 템플릿.
+- [google/skills](https://github.com/google/skills) - Google Cloud의 IAM 설정·아키텍처 설계·에이전트 배포 등을 지원하는 에이전트 스킬 모음.
 
 ## 에이전트 관측과 지식 관리
 
@@ -107,6 +109,7 @@
 - [bitwarden/agent-access](https://github.com/bitwarden/agent-access) - 비밀번호 저장소 전체를 노출하지 않고 원격 시스템에 필요한 자격증명을 전달하는 프로토콜과 CLI·SDK.
 - [louislam/uptime-kuma](https://github.com/louislam/uptime-kuma) - HTTP·TCP·DNS·Docker 서비스의 가동 상태를 감시하고 알림과 상태 페이지를 제공하는 셀프호스팅 모니터링 도구.
 - [imxieyi/Kernarium](https://github.com/imxieyi/Kernarium) - iOS에서 User-mode Linux 커널을 네이티브로 실행하고 사용자 공간 프로그램을 에뮬레이션하는 런타임.
+- [pithings/unkernel](https://github.com/pithings/unkernel) - Linux 커널을 WebAssembly로 컴파일해 브라우저에서 실행하고 ARM64 사용자 프로그램을 에뮬레이션하는 런타임.
 - [Flagsmith/flagsmith](https://github.com/Flagsmith/flagsmith) - 기능 플래그·원격 설정·A/B 테스트를 관리하는 셀프호스팅 가능 플랫폼.
 - [rustrak/rustrak](https://github.com/rustrak/rustrak) - Sentry SDK와 호환되며 오류·성능·로그·AI 에이전트 트레이스를 수집하는 셀프호스팅 관측 도구.
 - [liweiyi88/onedump](https://github.com/liweiyi88/onedump) - MySQL·PostgreSQL 백업 및 복원과 로컬·S3·SFTP 등 여러 저장 위치를 지원하는 도구.
