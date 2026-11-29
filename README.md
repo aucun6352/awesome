@@ -43,6 +43,7 @@
 - [pixel-agents-hq/pixel-agents](https://github.com/pixel-agents-hq/pixel-agents) - Claude Code 에이전트 활동을 픽셀 사무실로 보여주는 CLI와 VS Code 확장.
 - [leeiopd/orca-rpg-theme](https://github.com/leeiopd/orca-rpg-theme) - Orca용 16비트 RPG 픽셀 테마와 에이전트를 파티원으로 보여주는 패널 플러그인.
 - [cheeseade/lore-wiki](https://github.com/cheeseade/lore-wiki) - Claude Code 대화 세션을 마크다운 지식 위키로 증류·누적하는 플러그인.
+- [electricsheephq/lcm-x](https://github.com/electricsheephq/lcm-x) - 대화 턴을 로컬에 보관하고 에이전트가 검색할 수 있게 하는 Hermes Agent용 컨텍스트 엔진.
 
 ## MCP와 LLM 컨텍스트
 
@@ -90,6 +91,7 @@
 
 - [ByteByteGoHq/system-design-101](https://github.com/ByteByteGoHq/system-design-101) - 그림과 쉬운 설명으로 배우는 시스템 설계 및 면접 준비 자료.
 - [JoaoGeraldes/system-design-playground](https://github.com/JoaoGeraldes/system-design-playground) - 보드에서 시스템을 설계하고 사용자 부하에 따른 병목을 시뮬레이션하는 학습 도구.
+- [mattzcarey/everystate](https://github.com/mattzcarey/everystate) - TLA+ 명세의 도달 가능한 상태를 탐색해 불변식 위반과 교착 상태를 검사하는 모델 검사기.
 - [DovAmir/awesome-design-patterns](https://github.com/DovAmir/awesome-design-patterns) - 소프트웨어와 아키텍처 디자인 패턴 자료 모음.
 - [study8677/awesome-architecture](https://github.com/study8677/awesome-architecture) - 분산 시스템·AI 시스템 설계 튜토리얼과 아키텍처 템플릿·사례 모음.
 - [binhnguyennus/awesome-scalability](https://github.com/binhnguyennus/awesome-scalability) - 대규모 시스템의 확장성·신뢰성·성능 설계 패턴 자료 모음.
