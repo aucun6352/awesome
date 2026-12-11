@@ -19,6 +19,7 @@
   - [microsoft/EnvOpt](https://github.com/microsoft/EnvOpt) [![GitHub 스타](https://img.shields.io/github/stars/microsoft/EnvOpt)](https://github.com/microsoft/EnvOpt/stargazers) - 에이전트의 실패 사례에 맞춰 도구 사용 환경을 만들고 강화학습을 반복하는 프레임워크.
   - [microsoft/EvalOpt](https://github.com/microsoft/EvalOpt) [![GitHub 스타](https://img.shields.io/github/stars/microsoft/EvalOpt)](https://github.com/microsoft/EvalOpt/stargazers) - 사람이 두 결과 중 어느 쪽을 선호하는지 학습해 정답이 하나로 정해지지 않은 작업의 평가 기준을 개선하는 도구.
 - [langbot-app/LangBot](https://github.com/langbot-app/LangBot) [![GitHub 스타](https://img.shields.io/github/stars/langbot-app/LangBot)](https://github.com/langbot-app/LangBot/stargazers) - 지식 검색을 지원하는 LLM 챗봇을 Slack·Discord·Telegram 등에 배포하는 플랫폼.
+- [warpdotdev/open-factory-spec](https://github.com/warpdotdev/open-factory-spec) [![GitHub 스타](https://img.shields.io/github/stars/warpdotdev/open-factory-spec)](https://github.com/warpdotdev/open-factory-spec/stargazers) - 코딩 에이전트의 역할·워크플로·실행 환경을 Markdown과 YAML로 정의하는 공개 명세.
 
 <details>
     <summary>더보기</summary>
@@ -64,6 +65,7 @@
 - [leeiopd/orca-rpg-theme](https://github.com/leeiopd/orca-rpg-theme) [![GitHub 스타](https://img.shields.io/github/stars/leeiopd/orca-rpg-theme)](https://github.com/leeiopd/orca-rpg-theme/stargazers) - Orca용 16비트 RPG 픽셀 테마와 에이전트를 파티원으로 보여주는 패널 플러그인.
 - [cheeseade/lore-wiki](https://github.com/cheeseade/lore-wiki) [![GitHub 스타](https://img.shields.io/github/stars/cheeseade/lore-wiki)](https://github.com/cheeseade/lore-wiki/stargazers) - Claude Code 대화 세션을 마크다운 지식 위키로 증류·누적하는 플러그인.
 - [hindsightai/hindsight](https://github.com/hindsightai/hindsight) [![GitHub 스타](https://img.shields.io/github/stars/hindsightai/hindsight)](https://github.com/hindsightai/hindsight/stargazers) - 에이전트가 기억을 저장·검색하고 여러 기억을 종합해 답변하는 장기 메모리 시스템.
+- [volcengine/OpenViking](https://github.com/volcengine/OpenViking) [![GitHub 스타](https://img.shields.io/github/stars/volcengine/OpenViking)](https://github.com/volcengine/OpenViking/stargazers) - 에이전트의 지식·기억·스킬을 가상 파일시스템으로 정리하고 검색하는 컨텍스트 데이터베이스.
 
 <details>
     <summary>더보기</summary>
@@ -195,6 +197,7 @@
 - [Developing-Gamer/agent-sim](https://github.com/Developing-Gamer/agent-sim) [![GitHub 스타](https://img.shields.io/github/stars/Developing-Gamer/agent-sim)](https://github.com/Developing-Gamer/agent-sim/stargazers) - Linux의 x86Sim 기반 iOS 시뮬레이터에서 앱을 설치하고 화면을 읽거나 조작하는 테스트용 CLI와 MCP 서버.
 - [rust-unofficial/awesome-rust](https://github.com/rust-unofficial/awesome-rust) [![GitHub 스타](https://img.shields.io/github/stars/rust-unofficial/awesome-rust)](https://github.com/rust-unofficial/awesome-rust/stargazers) - Rust 코드와 학습·개발 자료 모음.
 - [google/anneal](https://github.com/google/anneal) [![GitHub 스타](https://img.shields.io/github/stars/google/anneal)](https://github.com/google/anneal/stargazers) - Rust 프로그램이 Lean 4로 작성한 명세를 만족하는지 형식 검증하는 도구.
+- [antfu/sketch-svg-match](https://github.com/antfu/sketch-svg-match) [![GitHub 스타](https://img.shields.io/github/stars/antfu/sketch-svg-match)](https://github.com/antfu/sketch-svg-match/stargazers) - 손으로 그린 스케치나 SVG와 시각적으로 유사한 아이콘을 찾는 라이브러리.
 
 
 <details>
