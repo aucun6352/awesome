@@ -87,6 +87,7 @@
 - [maximhq/bifrost](https://github.com/maximhq/bifrost) [![GitHub 스타](https://img.shields.io/github/stars/maximhq/bifrost)](https://github.com/maximhq/bifrost/stargazers) - 여러 LLM 제공자를 OpenAI 호환 API로 연결하고 장애 시 대체 모델 전환·부하 분산·의미 기반 캐싱을 지원하는 게이트웨이.
 - [NVIDIA/auto-ontology](https://github.com/NVIDIA/auto-ontology) [![GitHub 스타](https://img.shields.io/github/stars/NVIDIA/auto-ontology)](https://github.com/NVIDIA/auto-ontology/stargazers) - 데이터 메타데이터에서 온톨로지를 생성하고 MCP로 에이전트에 제공하는 Python 라이브러리.
 - [usemoss/moss](https://github.com/usemoss/moss) [![GitHub 스타](https://img.shields.io/github/stars/usemoss/moss)](https://github.com/usemoss/moss/stargazers) - 데이터 검색이 내장된 Moss LLM 추론 API의 Python·TypeScript 연동 예제 모음.
+- [mksglu/context-mode](https://github.com/mksglu/context-mode) [![GitHub 스타](https://img.shields.io/github/stars/mksglu/context-mode)](https://github.com/mksglu/context-mode/stargazers) - 도구 출력을 로컬 SQLite에 색인하고 코딩 에이전트에 필요한 부분만 돌려주는 플러그인.
 
 <details>
     <summary>더보기</summary>
@@ -116,6 +117,7 @@
 - [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) [![GitHub 스타](https://img.shields.io/github/stars/cathrynlavery/diagram-design)](https://github.com/cathrynlavery/diagram-design/stargazers) - HTML과 SVG로 다이어그램을 제작하는 코딩 에이전트용 디자인 스킬.
 - [thesysdev/openui](https://github.com/thesysdev/openui) [![GitHub 스타](https://img.shields.io/github/stars/thesysdev/openui)](https://github.com/thesysdev/openui/stargazers) - 전용 스트리밍 언어로 생성형 UI를 표현하고 여러 웹·모바일 프레임워크에서 렌더링하는 도구.
 - [erkamyaman/unslop-anything](https://github.com/erkamyaman/unslop-anything) [![GitHub 스타](https://img.shields.io/github/stars/erkamyaman/unslop-anything)](https://github.com/erkamyaman/unslop-anything/stargazers) - 웹·모바일 앱의 상투적인 AI 생성 디자인 패턴을 찾아 개선하는 에이전트 스킬.
+- [ydj515/ui-pattern-atlas](https://github.com/ydj515/ui-pattern-atlas) [![GitHub 스타](https://img.shields.io/github/stars/ydj515/ui-pattern-atlas)](https://github.com/ydj515/ui-pattern-atlas/stargazers) - 대화형 예제와 React·TypeScript·Tailwind CSS 구현을 제공하는 UI 패턴 모음.
 
 ## 미디어 제작
 
