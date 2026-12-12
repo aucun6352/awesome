@@ -66,6 +66,7 @@
 - [cheeseade/lore-wiki](https://github.com/cheeseade/lore-wiki) [![GitHub 스타](https://img.shields.io/github/stars/cheeseade/lore-wiki)](https://github.com/cheeseade/lore-wiki/stargazers) - Claude Code 대화 세션을 마크다운 지식 위키로 증류·누적하는 플러그인.
 - [hindsightai/hindsight](https://github.com/hindsightai/hindsight) [![GitHub 스타](https://img.shields.io/github/stars/hindsightai/hindsight)](https://github.com/hindsightai/hindsight/stargazers) - 에이전트가 기억을 저장·검색하고 여러 기억을 종합해 답변하는 장기 메모리 시스템.
 - [volcengine/OpenViking](https://github.com/volcengine/OpenViking) [![GitHub 스타](https://img.shields.io/github/stars/volcengine/OpenViking)](https://github.com/volcengine/OpenViking/stargazers) - 에이전트의 지식·기억·스킬을 가상 파일시스템으로 정리하고 검색하는 컨텍스트 데이터베이스.
+- [heardlabs/heard](https://github.com/heardlabs/heard) [![GitHub 스타](https://img.shields.io/github/stars/heardlabs/heard)](https://github.com/heardlabs/heard/stargazers) - macOS에서 Claude Code와 Codex의 작업 완료·실패·승인 요청을 음성으로 알리는 도구.
 
 <details>
     <summary>더보기</summary>
