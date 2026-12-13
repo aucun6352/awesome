@@ -119,12 +119,14 @@
 - [thesysdev/openui](https://github.com/thesysdev/openui) [![GitHub 스타](https://img.shields.io/github/stars/thesysdev/openui)](https://github.com/thesysdev/openui/stargazers) - 전용 스트리밍 언어로 생성형 UI를 표현하고 여러 웹·모바일 프레임워크에서 렌더링하는 도구.
 - [erkamyaman/unslop-anything](https://github.com/erkamyaman/unslop-anything) [![GitHub 스타](https://img.shields.io/github/stars/erkamyaman/unslop-anything)](https://github.com/erkamyaman/unslop-anything/stargazers) - 웹·모바일 앱의 상투적인 AI 생성 디자인 패턴을 찾아 개선하는 에이전트 스킬.
 - [ydj515/ui-pattern-atlas](https://github.com/ydj515/ui-pattern-atlas) [![GitHub 스타](https://img.shields.io/github/stars/ydj515/ui-pattern-atlas)](https://github.com/ydj515/ui-pattern-atlas/stargazers) - 대화형 예제와 React·TypeScript·Tailwind CSS 구현을 제공하는 UI 패턴 모음.
+- [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) [![GitHub 스타](https://img.shields.io/github/stars/wrong-nebula/sculta)](https://github.com/wrong-nebula/sculta/stargazers) - CLI와 MCP 서버로 3D 메시를 모델링하고 내보내는 Rust 엔진.
 
 ## 미디어 제작
 
 - [OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage) [![GitHub 스타](https://img.shields.io/github/stars/OpenMontageInc/OpenMontage)](https://github.com/OpenMontageInc/OpenMontage/stargazers) - AI 코딩 어시스턴트에 영상 제작 파이프라인·도구·스킬을 제공하는 시스템.
 - [jub0t/Concat](https://github.com/jub0t/Concat) [![GitHub 스타](https://img.shields.io/github/stars/jub0t/Concat)](https://github.com/jub0t/Concat/stargazers) - MCP와 JSON-RPC로 편집을 자동화할 수 있는 로컬 영상 편집기.
 - [onetwothr1/ink-orchid-painting](https://github.com/onetwothr1/ink-orchid-painting) [![GitHub 스타](https://img.shields.io/github/stars/onetwothr1/ink-orchid-painting)](https://github.com/onetwothr1/ink-orchid-painting/stargazers) - 브라우저에서 난초 수묵화와 어울리는 고전 시를 생성하는 도구.
+- [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) [![GitHub 스타](https://img.shields.io/github/stars/heygen-com/hyperframes)](https://github.com/heygen-com/hyperframes/stargazers) - HTML·CSS·JavaScript로 구성한 장면을 MP4로 렌더링하는 영상 제작 프레임워크.
 
 ## AI 응용과 모델
 
