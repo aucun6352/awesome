@@ -120,6 +120,7 @@
 - [erkamyaman/unslop-anything](https://github.com/erkamyaman/unslop-anything) [![GitHub 스타](https://img.shields.io/github/stars/erkamyaman/unslop-anything)](https://github.com/erkamyaman/unslop-anything/stargazers) - 웹·모바일 앱의 상투적인 AI 생성 디자인 패턴을 찾아 개선하는 에이전트 스킬.
 - [ydj515/ui-pattern-atlas](https://github.com/ydj515/ui-pattern-atlas) [![GitHub 스타](https://img.shields.io/github/stars/ydj515/ui-pattern-atlas)](https://github.com/ydj515/ui-pattern-atlas/stargazers) - 대화형 예제와 React·TypeScript·Tailwind CSS 구현을 제공하는 UI 패턴 모음.
 - [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) [![GitHub 스타](https://img.shields.io/github/stars/wrong-nebula/sculta)](https://github.com/wrong-nebula/sculta/stargazers) - CLI와 MCP 서버로 3D 메시를 모델링하고 내보내는 Rust 엔진.
+- [LeoStehlik/no-slop-ui](https://github.com/LeoStehlik/no-slop-ui) [![GitHub 스타](https://img.shields.io/github/stars/LeoStehlik/no-slop-ui)](https://github.com/LeoStehlik/no-slop-ui/stargazers) - 대시보드·폼·표의 가독성과 주요 동작의 발견성을 점검하는 에이전트 스킬.
 
 ## 미디어 제작
 
@@ -155,6 +156,7 @@
 - [kgrzybek/modular-monolith-with-ddd](https://github.com/kgrzybek/modular-monolith-with-ddd) [![GitHub 스타](https://img.shields.io/github/stars/kgrzybek/modular-monolith-with-ddd)](https://github.com/kgrzybek/modular-monolith-with-ddd/stargazers) - 도메인 주도 설계로 구현한 모듈형 모놀리스 애플리케이션 예제.
 - [Universal-Commerce-Protocol/ucp](https://github.com/Universal-Commerce-Protocol/ucp) [![GitHub 스타](https://img.shields.io/github/stars/Universal-Commerce-Protocol/ucp)](https://github.com/Universal-Commerce-Protocol/ucp/stargazers) - Universal Commerce Protocol의 명세와 문서.
 - [tt-a1i/archify](https://github.com/tt-a1i/archify) [![GitHub 스타](https://img.shields.io/github/stars/tt-a1i/archify)](https://github.com/tt-a1i/archify/stargazers) - 코드베이스 구조와 PR 변경 내용을 인터랙티브 다이어그램으로 보여주는 에이전트 스킬.
+- [papapitufo/atlas](https://github.com/papapitufo/atlas) [![GitHub 스타](https://img.shields.io/github/stars/papapitufo/atlas)](https://github.com/papapitufo/atlas/stargazers) - 코드 구조와 커밋별 변경 범위를 펼쳐 볼 수 있는 계층형 다이어그램으로 보여주는 Claude Code 플러그인.
 
 <details>
     <summary>더보기</summary>
@@ -220,6 +222,8 @@
 - [Coding-Solo/godot-mcp](https://github.com/Coding-Solo/godot-mcp) [![GitHub 스타](https://img.shields.io/github/stars/Coding-Solo/godot-mcp)](https://github.com/Coding-Solo/godot-mcp/stargazers) - Godot 편집기 실행·프로젝트 실행·디버그 출력 수집을 지원하는 MCP 서버.
 - [Mugen87/yuka](https://github.com/Mugen87/yuka) [![GitHub 스타](https://img.shields.io/github/stars/Mugen87/yuka)](https://github.com/Mugen87/yuka/stargazers) - 게임 AI 개발을 위한 JavaScript 라이브러리.
 - [SunshineStream/Sunshine](https://github.com/SunshineStream/Sunshine) [![GitHub 스타](https://img.shields.io/github/stars/SunshineStream/Sunshine)](https://github.com/SunshineStream/Sunshine/stargazers) - Moonlight 클라이언트에 게임을 스트리밍하는 셀프호스팅 호스트.
+- [TakWolf/fusion-pixel-font](https://github.com/TakWolf/fusion-pixel-font) [![GitHub 스타](https://img.shields.io/github/stars/TakWolf/fusion-pixel-font)](https://github.com/TakWolf/fusion-pixel-font/stargazers) - 라틴 문자와 한·중·일 문자를 지원하는 오픈소스 고딕체 픽셀 글꼴.
+- [xikhar/pixelcore](https://github.com/xikhar/pixelcore) [![GitHub 스타](https://img.shields.io/github/stars/xikhar/pixelcore)](https://github.com/xikhar/pixelcore/stargazers) - WebGL2 엔진으로 조명과 움직임이 있는 픽셀 아트 게임·애니메이션을 제작하는 에이전트 스킬.
 
 ## 셀프호스팅과 개인 생활 도구
 
@@ -228,7 +232,8 @@
 - [dani-garcia/vaultwarden](https://github.com/dani-garcia/vaultwarden) [![GitHub 스타](https://img.shields.io/github/stars/dani-garcia/vaultwarden)](https://github.com/dani-garcia/vaultwarden/stargazers) - Rust로 작성한 비공식 Bitwarden 호환 서버.
 - [MBombeck/HealthLog](https://github.com/MBombeck/HealthLog) [![GitHub 스타](https://img.shields.io/github/stars/MBombeck/HealthLog)](https://github.com/MBombeck/HealthLog/stargazers) - 체중·혈압·혈당·수면·복약 등을 기록하는 셀프호스팅 건강 관리 PWA.
 - [MBombeck/healthlog-iOS](https://github.com/MBombeck/healthlog-iOS) [![GitHub 스타](https://img.shields.io/github/stars/MBombeck/healthlog-iOS)](https://github.com/MBombeck/healthlog-iOS/stargazers) - 자체 HealthLog 서버와 연동하고 Apple Health 양방향 동기화를 지원하는 iPhone·Apple Watch 앱.
-- [NYLLON-SOFTWARE/SignuDoc](https://github.com/NYLLON-SOFTWARE/SignuDoc) [![GitHub 스타](https://img.shields.io/github/stars/NYLLON-SOFTWARE/SignuDoc)](https://github.com/NYLLON-SOFTWARE/SignuDoc/stargazers) - PDF 서명 요청을 이메일로 보내고 서명 진행 상태를 추적하는 전자서명 플랫폼.
+- [nyllon-software/SignuDoc](https://github.com/nyllon-software/SignuDoc) [![GitHub 스타](https://img.shields.io/github/stars/nyllon-software/SignuDoc)](https://github.com/nyllon-software/SignuDoc/stargazers) - PDF 서명 요청을 이메일로 보내고 서명 진행 상태를 추적하는 전자서명 플랫폼.
+- [abhinavxd/libredesk](https://github.com/abhinavxd/libredesk) [![GitHub 스타](https://img.shields.io/github/stars/abhinavxd/libredesk)](https://github.com/abhinavxd/libredesk/stargazers) - 이메일·웹 채팅·WhatsApp 문의를 한 받은편지함에서 처리하는 셀프호스팅 고객 지원 도구.
 
 <details>
     <summary>더보기</summary>
