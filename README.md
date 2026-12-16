@@ -5,7 +5,7 @@
 ## AI 코딩 에이전트와 오케스트레이션
 
 - [anomalyco/opencode](https://github.com/anomalyco/opencode) [![GitHub 스타](https://img.shields.io/github/stars/anomalyco/opencode)](https://github.com/anomalyco/opencode/stargazers) - 오픈소스 AI 코딩 에이전트.
-  - [anomalyco/opencode-rune](https://github.com/anomalyco/opencode-rune) [![GitHub 스타](https://img.shields.io/github/stars/anomalyco/opencode-rune)](https://github.com/anomalyco/opencode-rune/stargazers) - Rune 엔진을 기반으로 Rust로 구현한 OpenCode 데스크톱 클라이언트.
+  - ~~[anomalyco/opencode-rune](https://github.com/anomalyco/opencode-rune) [![GitHub 스타](https://img.shields.io/github/stars/anomalyco/opencode-rune)](https://github.com/anomalyco/opencode-rune/stargazers) - Rune 엔진을 기반으로 Rust로 구현한 OpenCode 데스크톱 클라이언트.~~
 - [code-yeongyu/oh-my-openagent](https://github.com/code-yeongyu/oh-my-openagent) [![GitHub 스타](https://img.shields.io/github/stars/code-yeongyu/oh-my-openagent)](https://github.com/code-yeongyu/oh-my-openagent/stargazers) - 여러 모델과 에이전트를 조합해 조사·개발 작업을 수행하는 CLI 에이전트.
 - [mvschwarz/openrig](https://github.com/mvschwarz/openrig) [![GitHub 스타](https://img.shields.io/github/stars/mvschwarz/openrig)](https://github.com/mvschwarz/openrig/stargazers) - 역할·공유 맥락·담당 작업을 가진 코딩 에이전트 팀 구성 도구.
 - [stablyai/orca](https://github.com/stablyai/orca) [![GitHub 스타](https://img.shields.io/github/stars/stablyai/orca)](https://github.com/stablyai/orca/stargazers) - 데스크톱·모바일·원격 런타임에서 여러 코딩 에이전트를 실행하는 도구.
@@ -20,6 +20,7 @@
   - [microsoft/EvalOpt](https://github.com/microsoft/EvalOpt) [![GitHub 스타](https://img.shields.io/github/stars/microsoft/EvalOpt)](https://github.com/microsoft/EvalOpt/stargazers) - 사람이 두 결과 중 어느 쪽을 선호하는지 학습해 정답이 하나로 정해지지 않은 작업의 평가 기준을 개선하는 도구.
 - [langbot-app/LangBot](https://github.com/langbot-app/LangBot) [![GitHub 스타](https://img.shields.io/github/stars/langbot-app/LangBot)](https://github.com/langbot-app/LangBot/stargazers) - 지식 검색을 지원하는 LLM 챗봇을 Slack·Discord·Telegram 등에 배포하는 플랫폼.
 - [warpdotdev/open-factory-spec](https://github.com/warpdotdev/open-factory-spec) [![GitHub 스타](https://img.shields.io/github/stars/warpdotdev/open-factory-spec)](https://github.com/warpdotdev/open-factory-spec/stargazers) - 코딩 에이전트의 역할·워크플로·실행 환경을 Markdown과 YAML로 정의하는 공개 명세.
+- [future-agi/omega](https://github.com/future-agi/omega) [![GitHub 스타](https://img.shields.io/github/stars/future-agi/omega)](https://github.com/future-agi/omega/stargazers) - 일정·웹훅에 반응하고 중단 후 작업을 재개할 수 있는 장기 실행 에이전트 팀용 TypeScript 프레임워크.
 
 <details>
     <summary>더보기</summary>
@@ -135,6 +136,7 @@
 - [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor) [![GitHub 스타](https://img.shields.io/github/stars/HKUDS/DeepTutor)](https://github.com/HKUDS/DeepTutor/stargazers) - AI 에이전트와 RAG를 활용하는 개인화 학습 튜터.
 - [ai-job-search-dev/ai-job-search](https://github.com/ai-job-search-dev/ai-job-search) [![GitHub 스타](https://img.shields.io/github/stars/ai-job-search-dev/ai-job-search)](https://github.com/ai-job-search-dev/ai-job-search/stargazers) - 채용 공고 평가·이력서 맞춤화·자기소개서·면접 준비를 돕는 Claude Code 기반 프레임워크.
 - [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) [![GitHub 스타](https://img.shields.io/github/stars/magnitudedev/magnitude)](https://github.com/magnitudedev/magnitude/stargazers) - 모델을 GPU·RAM·SSD에 나눠 배치해 로컬에서 실행하는 LLM 추론 엔진.
+- [lymvista/DeskDive](https://github.com/lymvista/DeskDive) [![GitHub 스타](https://img.shields.io/github/stars/lymvista/DeskDive)](https://github.com/lymvista/DeskDive/stargazers) - 화면 캡처와 마우스·키보드 제어를 MCP 서버로 제공하는 Rust 데스크톱 에이전트.
 
 <details>
     <summary>더보기</summary>
