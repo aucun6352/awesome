@@ -47,6 +47,7 @@
 - [github/spec-kit](https://github.com/github/spec-kit) [![GitHub 스타](https://img.shields.io/github/stars/github/spec-kit)](https://github.com/github/spec-kit/stargazers) - 기능 명세를 구현 계획과 작업 목록으로 구체화하는 코딩 에이전트용 CLI와 템플릿.
 - [google/skills](https://github.com/google/skills) [![GitHub 스타](https://img.shields.io/github/stars/google/skills)](https://github.com/google/skills/stargazers) - Google Cloud의 IAM 설정·아키텍처 설계·에이전트 배포 등을 지원하는 에이전트 스킬 모음.
 - [openai/plugins](https://github.com/openai/plugins) [![GitHub 스타](https://img.shields.io/github/stars/openai/plugins)](https://github.com/openai/plugins/stargazers) - 매니페스트와 스킬·MCP 설정을 어떻게 묶는지 보여주는 Codex 플러그인 예제 모음.
+- [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) [![GitHub 스타](https://img.shields.io/github/stars/google-gemini/gemini-skills)](https://github.com/google-gemini/gemini-skills/stargazers) - Gemini API·SDK로 앱을 개발하고 임베딩 기반 검색을 구현하는 데 도움을 주는 에이전트 스킬 모음.
 
 
 <details>
@@ -208,6 +209,7 @@
 - [Developing-Gamer/agent-sim](https://github.com/Developing-Gamer/agent-sim) [![GitHub 스타](https://img.shields.io/github/stars/Developing-Gamer/agent-sim)](https://github.com/Developing-Gamer/agent-sim/stargazers) - Linux의 x86Sim 기반 iOS 시뮬레이터에서 앱을 설치하고 화면을 읽거나 조작하는 테스트용 CLI와 MCP 서버.
 - [rust-unofficial/awesome-rust](https://github.com/rust-unofficial/awesome-rust) [![GitHub 스타](https://img.shields.io/github/stars/rust-unofficial/awesome-rust)](https://github.com/rust-unofficial/awesome-rust/stargazers) - Rust 코드와 학습·개발 자료 모음.
 - [google/anneal](https://github.com/google/anneal) [![GitHub 스타](https://img.shields.io/github/stars/google/anneal)](https://github.com/google/anneal/stargazers) - Rust 프로그램이 Lean 4로 작성한 명세를 만족하는지 형식 검증하는 도구.
+- [anthropics/rattle](https://github.com/anthropics/rattle) [![GitHub 스타](https://img.shields.io/github/stars/anthropics/rattle)](https://github.com/anthropics/rattle/stargazers) - 프로그램 동작을 형식 검증하기 위한 Rust 계열 의존 타입 언어와 컴파일러의 연구 프리뷰.
 - [made-in-common/sketch-svg-match](https://github.com/made-in-common/sketch-svg-match) [![GitHub 스타](https://img.shields.io/github/stars/made-in-common/sketch-svg-match)](https://github.com/made-in-common/sketch-svg-match/stargazers) - 손으로 그린 스케치나 SVG와 시각적으로 유사한 아이콘을 찾는 라이브러리.
 
 
