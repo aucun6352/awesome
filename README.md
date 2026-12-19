@@ -21,6 +21,7 @@
 - [langbot-app/LangBot](https://github.com/langbot-app/LangBot) [![GitHub 스타](https://img.shields.io/github/stars/langbot-app/LangBot)](https://github.com/langbot-app/LangBot/stargazers) - 지식 검색을 지원하는 LLM 챗봇을 Slack·Discord·Telegram 등에 배포하는 플랫폼.
 - [warpdotdev/open-factory-spec](https://github.com/warpdotdev/open-factory-spec) [![GitHub 스타](https://img.shields.io/github/stars/warpdotdev/open-factory-spec)](https://github.com/warpdotdev/open-factory-spec/stargazers) - 코딩 에이전트의 역할·워크플로·실행 환경을 Markdown과 YAML로 정의하는 공개 명세.
 - [future-agi/omega](https://github.com/future-agi/omega) [![GitHub 스타](https://img.shields.io/github/stars/future-agi/omega)](https://github.com/future-agi/omega/stargazers) - 일정·웹훅에 반응하고 중단 후 작업을 재개할 수 있는 장기 실행 에이전트 팀용 TypeScript 프레임워크.
+- [google-research/harness2](https://github.com/google-research/harness2) [![GitHub 스타](https://img.shields.io/github/stars/google-research/harness2)](https://github.com/google-research/harness2/stargazers) - 모델 가중치를 고정한 채 같은 작업에서 에이전트 실행 설정의 변경안을 시험·비교하고, 채택한 변경에서 얻은 교훈을 이후 작업에 활용하는 연구 프레임워크.
 
 <details>
     <summary>더보기</summary>
@@ -234,6 +235,7 @@
 ## 셀프호스팅과 개인 생활 도구
 
 - [gethomepage/homepage](https://github.com/gethomepage/homepage) [![GitHub 스타](https://img.shields.io/github/stars/gethomepage/homepage)](https://github.com/gethomepage/homepage/stargazers) - Docker와 서비스 API를 연동하는 맞춤형 시작 페이지·대시보드.
+- [immich-app/immich](https://github.com/immich-app/immich) [![GitHub 스타](https://img.shields.io/github/stars/immich-app/immich)](https://github.com/immich-app/immich/stargazers) - 모바일 사진·동영상을 자체 서버에 백업하고 웹과 모바일에서 관리하는 셀프호스팅 도구.
 - [pixelspark/sushitrain](https://github.com/pixelspark/sushitrain) [![GitHub 스타](https://img.shields.io/github/stars/pixelspark/sushitrain)](https://github.com/pixelspark/sushitrain/stargazers) - Syncthing으로 기기 간 파일을 동기화하는 iOS 앱.
 - [dani-garcia/vaultwarden](https://github.com/dani-garcia/vaultwarden) [![GitHub 스타](https://img.shields.io/github/stars/dani-garcia/vaultwarden)](https://github.com/dani-garcia/vaultwarden/stargazers) - Rust로 작성한 비공식 Bitwarden 호환 서버.
 - [MBombeck/HealthLog](https://github.com/MBombeck/HealthLog) [![GitHub 스타](https://img.shields.io/github/stars/MBombeck/HealthLog)](https://github.com/MBombeck/HealthLog/stargazers) - 체중·혈압·혈당·수면·복약 등을 기록하는 셀프호스팅 건강 관리 PWA.
