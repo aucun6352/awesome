@@ -212,6 +212,7 @@
 - [google/anneal](https://github.com/google/anneal) [![GitHub 스타](https://img.shields.io/github/stars/google/anneal)](https://github.com/google/anneal/stargazers) - Rust 프로그램이 Lean 4로 작성한 명세를 만족하는지 형식 검증하는 도구.
 - [anthropics/rattle](https://github.com/anthropics/rattle) [![GitHub 스타](https://img.shields.io/github/stars/anthropics/rattle)](https://github.com/anthropics/rattle/stargazers) - 프로그램 동작을 형식 검증하기 위한 Rust 계열 의존 타입 언어와 컴파일러의 연구 프리뷰.
 - [made-in-common/sketch-svg-match](https://github.com/made-in-common/sketch-svg-match) [![GitHub 스타](https://img.shields.io/github/stars/made-in-common/sketch-svg-match)](https://github.com/made-in-common/sketch-svg-match/stargazers) - 손으로 그린 스케치나 SVG와 시각적으로 유사한 아이콘을 찾는 라이브러리.
+- [stencil-hq/tern](https://github.com/stencil-hq/tern) [![GitHub 스타](https://img.shields.io/github/stars/stencil-hq/tern)](https://github.com/stencil-hq/tern/stargazers) - 데스크톱·모바일·브라우저에서 같은 셸 세션에 접속할 수 있는 Rust 기반 터미널 멀티플렉서.
 
 
 <details>
