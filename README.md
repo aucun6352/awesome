@@ -140,6 +140,7 @@
 - [ai-job-search-dev/ai-job-search](https://github.com/ai-job-search-dev/ai-job-search) [![GitHub 스타](https://img.shields.io/github/stars/ai-job-search-dev/ai-job-search)](https://github.com/ai-job-search-dev/ai-job-search/stargazers) - 채용 공고 평가·이력서 맞춤화·자기소개서·면접 준비를 돕는 Claude Code 기반 프레임워크.
 - [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) [![GitHub 스타](https://img.shields.io/github/stars/magnitudedev/magnitude)](https://github.com/magnitudedev/magnitude/stargazers) - 모델을 GPU·RAM·SSD에 나눠 배치해 로컬에서 실행하는 LLM 추론 엔진.
 - [lymvista/DeskDive](https://github.com/lymvista/DeskDive) [![GitHub 스타](https://img.shields.io/github/stars/lymvista/DeskDive)](https://github.com/lymvista/DeskDive/stargazers) - 화면 캡처와 마우스·키보드 제어를 MCP 서버로 제공하는 Rust 데스크톱 에이전트.
+- [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA) [![GitHub 스타](https://img.shields.io/github/stars/NVIDIA/NOCA)](https://github.com/NVIDIA/NOCA/stargazers) - 격리된 환경에서 데스크톱·브라우저·터미널 작업을 수행하는 AI 에이전트의 도구 승인과 실행 기록을 살펴보는 연구 도구.
 
 <details>
     <summary>더보기</summary>
