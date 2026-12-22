@@ -125,6 +125,7 @@
 - [ydj515/ui-pattern-atlas](https://github.com/ydj515/ui-pattern-atlas) [![GitHub 스타](https://img.shields.io/github/stars/ydj515/ui-pattern-atlas)](https://github.com/ydj515/ui-pattern-atlas/stargazers) - 대화형 예제와 React·TypeScript·Tailwind CSS 구현을 제공하는 UI 패턴 모음.
 - [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) [![GitHub 스타](https://img.shields.io/github/stars/wrong-nebula/sculta)](https://github.com/wrong-nebula/sculta/stargazers) - CLI와 MCP 서버로 3D 메시를 모델링하고 내보내는 Rust 엔진.
 - [LeoStehlik/no-slop-ui](https://github.com/LeoStehlik/no-slop-ui) [![GitHub 스타](https://img.shields.io/github/stars/LeoStehlik/no-slop-ui)](https://github.com/LeoStehlik/no-slop-ui/stargazers) - 대시보드·폼·표의 가독성과 주요 동작의 발견성을 점검하는 에이전트 스킬.
+- [21ar/open-ui](https://github.com/21ar/open-ui) [![GitHub 스타](https://img.shields.io/github/stars/21ar/open-ui)](https://github.com/21ar/open-ui/stargazers) - 실제 앱의 탭·스와이프·드래그 반응을 담은 영상과 디자인 가이드 모음.
 
 ## 미디어 제작
 
@@ -186,6 +187,7 @@
 - [liweiyi88/onedump](https://github.com/liweiyi88/onedump) [![GitHub 스타](https://img.shields.io/github/stars/liweiyi88/onedump)](https://github.com/liweiyi88/onedump/stargazers) - MySQL·PostgreSQL 백업 및 복원과 로컬·S3·SFTP 등 여러 저장 위치를 지원하는 도구.
 - [Infisical/infisical](https://github.com/Infisical/infisical) [![GitHub 스타](https://img.shields.io/github/stars/Infisical/infisical)](https://github.com/Infisical/infisical/stargazers) - 애플리케이션 시크릿과 인증서를 관리하고 자격증명 교체를 자동화하는 플랫폼.
 - [MiniMax-AI/MFlashKV](https://github.com/MiniMax-AI/MFlashKV) [![GitHub 스타](https://img.shields.io/github/stars/MiniMax-AI/MFlashKV)](https://github.com/MiniMax-AI/MFlashKV/stargazers) - CUDA·Ascend 가속기 커널에서 NVMe SSD 블록을 읽고 쓰는 라이브러리.
+- [deepseek-ai/3FS](https://github.com/deepseek-ai/3FS) [![GitHub 스타](https://img.shields.io/github/stars/deepseek-ai/3FS)](https://github.com/deepseek-ai/3FS/stargazers) - SSD와 RDMA 네트워크를 활용해 AI 학습·추론에 공유 스토리지를 제공하는 분산 파일시스템.
 
 <details>
     <summary>더보기</summary>
