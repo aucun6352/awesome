@@ -93,6 +93,7 @@
 - [NVIDIA/auto-ontology](https://github.com/NVIDIA/auto-ontology) [![GitHub 스타](https://img.shields.io/github/stars/NVIDIA/auto-ontology)](https://github.com/NVIDIA/auto-ontology/stargazers) - 데이터 메타데이터에서 온톨로지를 생성하고 MCP로 에이전트에 제공하는 Python 라이브러리.
 - [usemoss/moss](https://github.com/usemoss/moss) [![GitHub 스타](https://img.shields.io/github/stars/usemoss/moss)](https://github.com/usemoss/moss/stargazers) - 데이터 검색이 내장된 Moss LLM 추론 API의 Python·TypeScript 연동 예제 모음.
 - [mksglu/context-mode](https://github.com/mksglu/context-mode) [![GitHub 스타](https://img.shields.io/github/stars/mksglu/context-mode)](https://github.com/mksglu/context-mode/stargazers) - 도구 출력을 로컬 SQLite에 색인하고 코딩 에이전트에 필요한 부분만 돌려주는 플러그인.
+- [cloudspannerecosystem/spannercg](https://github.com/cloudspannerecosystem/spannercg) [![GitHub 스타](https://img.shields.io/github/stars/cloudspannerecosystem/spannercg)](https://github.com/cloudspannerecosystem/spannercg/stargazers) - Google Cloud Spanner에 팀의 코드 그래프를 공유해 코딩 에이전트가 소스와 함수 호출 경로를 조회하도록 돕는 도구.
 
 <details>
     <summary>더보기</summary>
