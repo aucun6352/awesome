@@ -49,6 +49,7 @@
 - [google/skills](https://github.com/google/skills) [![GitHub 스타](https://img.shields.io/github/stars/google/skills)](https://github.com/google/skills/stargazers) - Google Cloud의 IAM 설정·아키텍처 설계·에이전트 배포 등을 지원하는 에이전트 스킬 모음.
 - [openai/plugins](https://github.com/openai/plugins) [![GitHub 스타](https://img.shields.io/github/stars/openai/plugins)](https://github.com/openai/plugins/stargazers) - 매니페스트와 스킬·MCP 설정을 어떻게 묶는지 보여주는 Codex 플러그인 예제 모음.
 - [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) [![GitHub 스타](https://img.shields.io/github/stars/google-gemini/gemini-skills)](https://github.com/google-gemini/gemini-skills/stargazers) - Gemini API·SDK로 앱을 개발하고 임베딩 기반 검색을 구현하는 데 도움을 주는 에이전트 스킬 모음.
+- [google-gemini/demolab](https://github.com/google-gemini/demolab) [![GitHub 스타](https://img.shields.io/github/stars/google-gemini/demolab)](https://github.com/google-gemini/demolab/stargazers) - 웹 프런트엔드 디자인·대화형 데모 제작·심층 리서치를 위한 Gemini 팀의 에이전트 스킬 모음.
 
 
 <details>
@@ -71,6 +72,7 @@
 - [hindsightai/hindsight](https://github.com/hindsightai/hindsight) [![GitHub 스타](https://img.shields.io/github/stars/hindsightai/hindsight)](https://github.com/hindsightai/hindsight/stargazers) - 에이전트가 기억을 저장·검색하고 여러 기억을 종합해 답변하는 장기 메모리 시스템.
 - [volcengine/OpenViking](https://github.com/volcengine/OpenViking) [![GitHub 스타](https://img.shields.io/github/stars/volcengine/OpenViking)](https://github.com/volcengine/OpenViking/stargazers) - 에이전트의 지식·기억·스킬을 가상 파일시스템으로 정리하고 검색하는 컨텍스트 데이터베이스.
 - [heardlabs/heard](https://github.com/heardlabs/heard) [![GitHub 스타](https://img.shields.io/github/stars/heardlabs/heard)](https://github.com/heardlabs/heard/stargazers) - macOS에서 Claude Code와 Codex의 작업 완료·실패·승인 요청을 음성으로 알리는 도구.
+- [mlflow/mlflow](https://github.com/mlflow/mlflow) [![GitHub 스타](https://img.shields.io/github/stars/mlflow/mlflow)](https://github.com/mlflow/mlflow/stargazers) - LLM·에이전트 실행의 추적·평가와 프롬프트 관리를 지원하는 셀프호스팅 가능 플랫폼.
 
 <details>
     <summary>더보기</summary>
