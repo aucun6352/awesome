@@ -50,6 +50,7 @@
 - [openai/plugins](https://github.com/openai/plugins) [![GitHub 스타](https://img.shields.io/github/stars/openai/plugins)](https://github.com/openai/plugins/stargazers) - 매니페스트와 스킬·MCP 설정을 어떻게 묶는지 보여주는 Codex 플러그인 예제 모음.
 - [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) [![GitHub 스타](https://img.shields.io/github/stars/google-gemini/gemini-skills)](https://github.com/google-gemini/gemini-skills/stargazers) - Gemini API·SDK로 앱을 개발하고 임베딩 기반 검색을 구현하는 데 도움을 주는 에이전트 스킬 모음.
 - [google-gemini/demolab](https://github.com/google-gemini/demolab) [![GitHub 스타](https://img.shields.io/github/stars/google-gemini/demolab)](https://github.com/google-gemini/demolab/stargazers) - 웹 프런트엔드 디자인·대화형 데모 제작·심층 리서치를 위한 Gemini 팀의 에이전트 스킬 모음.
+- [NVlabs/nanolize](https://github.com/NVlabs/nanolize) [![GitHub 스타](https://img.shields.io/github/stars/NVlabs/nanolize)](https://github.com/NVlabs/nanolize/stargazers) - 코딩 에이전트로 기존 코드베이스를 단순화하고 보존할 동작을 검증하는 도구.
 
 
 <details>
@@ -73,6 +74,7 @@
 - [volcengine/OpenViking](https://github.com/volcengine/OpenViking) [![GitHub 스타](https://img.shields.io/github/stars/volcengine/OpenViking)](https://github.com/volcengine/OpenViking/stargazers) - 에이전트의 지식·기억·스킬을 가상 파일시스템으로 정리하고 검색하는 컨텍스트 데이터베이스.
 - [heardlabs/heard](https://github.com/heardlabs/heard) [![GitHub 스타](https://img.shields.io/github/stars/heardlabs/heard)](https://github.com/heardlabs/heard/stargazers) - macOS에서 Claude Code와 Codex의 작업 완료·실패·승인 요청을 음성으로 알리는 도구.
 - [mlflow/mlflow](https://github.com/mlflow/mlflow) [![GitHub 스타](https://img.shields.io/github/stars/mlflow/mlflow)](https://github.com/mlflow/mlflow/stargazers) - LLM·에이전트 실행의 추적·평가와 프롬프트 관리를 지원하는 셀프호스팅 가능 플랫폼.
+- [future-agi/future-agi](https://github.com/future-agi/future-agi) [![GitHub 스타](https://img.shields.io/github/stars/future-agi/future-agi)](https://github.com/future-agi/future-agi/stargazers) - 에이전트 실행을 추적·평가하고 모의 사용자 시나리오로 테스트할 수 있는 셀프호스팅 플랫폼.
 
 <details>
     <summary>더보기</summary>
@@ -145,6 +147,7 @@
 - [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) [![GitHub 스타](https://img.shields.io/github/stars/magnitudedev/magnitude)](https://github.com/magnitudedev/magnitude/stargazers) - 모델을 GPU·RAM·SSD에 나눠 배치해 로컬에서 실행하는 LLM 추론 엔진.
 - [lymvista/DeskDive](https://github.com/lymvista/DeskDive) [![GitHub 스타](https://img.shields.io/github/stars/lymvista/DeskDive)](https://github.com/lymvista/DeskDive/stargazers) - 화면 캡처와 마우스·키보드 제어를 MCP 서버로 제공하는 Rust 데스크톱 에이전트.
 - [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA) [![GitHub 스타](https://img.shields.io/github/stars/NVIDIA/NOCA)](https://github.com/NVIDIA/NOCA/stargazers) - 격리된 환경에서 데스크톱·브라우저·터미널 작업을 수행하는 AI 에이전트의 도구 승인과 실행 기록을 살펴보는 연구 도구.
+- [Thysrael/Horizon](https://github.com/Thysrael/Horizon) [![GitHub 스타](https://img.shields.io/github/stars/Thysrael/Horizon)](https://github.com/Thysrael/Horizon/stargazers) - RSS·GitHub 등 여러 출처의 글을 모아 중복을 제거하고 설정한 기준에 따라 AI 브리핑을 생성하는 도구.
 
 <details>
     <summary>더보기</summary>
