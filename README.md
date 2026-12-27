@@ -114,6 +114,7 @@
 
 - [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) [![GitHub 스타](https://img.shields.io/github/stars/ChromeDevTools/chrome-devtools-mcp)](https://github.com/ChromeDevTools/chrome-devtools-mcp/stargazers) - 코딩 에이전트에 Chrome 브라우저 제어·디버깅·성능 분석을 제공하는 MCP 서버와 CLI.
 - [h4ckf0r0day/obscura](https://github.com/h4ckf0r0day/obscura) [![GitHub 스타](https://img.shields.io/github/stars/h4ckf0r0day/obscura)](https://github.com/h4ckf0r0day/obscura/stargazers) - 웹 수집과 AI 에이전트 자동화를 위한 Rust 기반 헤드리스 브라우저 엔진.
+- [context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser) [![GitHub 스타](https://img.shields.io/github/stars/context-dot-dev/blood-browser)](https://github.com/context-dot-dev/blood-browser/stargazers) - Chromium 없이 페이지를 렌더링하고 HTML 추출과 스크린샷 캡처를 지원하는 헤드리스 브라우저.
 
 ## AI 디자인
 
@@ -222,6 +223,8 @@
 - [anthropics/rattle](https://github.com/anthropics/rattle) [![GitHub 스타](https://img.shields.io/github/stars/anthropics/rattle)](https://github.com/anthropics/rattle/stargazers) - 프로그램 동작을 형식 검증하기 위한 Rust 계열 의존 타입 언어와 컴파일러의 연구 프리뷰.
 - [made-in-common/sketch-svg-match](https://github.com/made-in-common/sketch-svg-match) [![GitHub 스타](https://img.shields.io/github/stars/made-in-common/sketch-svg-match)](https://github.com/made-in-common/sketch-svg-match/stargazers) - 손으로 그린 스케치나 SVG와 시각적으로 유사한 아이콘을 찾는 라이브러리.
 - [stencil-hq/tern](https://github.com/stencil-hq/tern) [![GitHub 스타](https://img.shields.io/github/stars/stencil-hq/tern)](https://github.com/stencil-hq/tern/stargazers) - 데스크톱·모바일·브라우저에서 같은 셸 세션에 접속할 수 있는 Rust 기반 터미널 멀티플렉서.
+- [anomalyco/blood](https://github.com/anomalyco/blood) [![GitHub 스타](https://img.shields.io/github/stars/anomalyco/blood)](https://github.com/anomalyco/blood/stargazers) - 네이티브 코드와 WebAssembly로 컴파일되는 범용 프로그래밍 언어.
+- [HeyPuter/everything](https://github.com/HeyPuter/everything) [![GitHub 스타](https://img.shields.io/github/stars/HeyPuter/everything)](https://github.com/HeyPuter/everything/stargazers) - 문서·스프레드시트·프레젠테이션 등 오픈소스 웹 앱의 소스 코드를 모은 모노레포.
 
 
 <details>
