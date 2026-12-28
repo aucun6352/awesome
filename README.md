@@ -139,6 +139,7 @@
 - [jub0t/Concat](https://github.com/jub0t/Concat) [![GitHub 스타](https://img.shields.io/github/stars/jub0t/Concat)](https://github.com/jub0t/Concat/stargazers) - MCP와 JSON-RPC로 편집을 자동화할 수 있는 로컬 영상 편집기.
 - [onetwothr1/ink-orchid-painting](https://github.com/onetwothr1/ink-orchid-painting) [![GitHub 스타](https://img.shields.io/github/stars/onetwothr1/ink-orchid-painting)](https://github.com/onetwothr1/ink-orchid-painting/stargazers) - 브라우저에서 난초 수묵화와 어울리는 고전 시를 생성하는 도구.
 - [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) [![GitHub 스타](https://img.shields.io/github/stars/heygen-com/hyperframes)](https://github.com/heygen-com/hyperframes/stargazers) - HTML·CSS·JavaScript로 구성한 장면을 MP4로 렌더링하는 영상 제작 프레임워크.
+- [anomalyco/bloodshot](https://github.com/anomalyco/bloodshot) [![GitHub 스타](https://img.shields.io/github/stars/anomalyco/bloodshot)](https://github.com/anomalyco/bloodshot/stargazers) - Blood 코드로 3D 장면을 모델링하고 렌더링해 합성·편집하는 영상 제작 도구.
 
 ## AI 응용과 모델
 
@@ -195,6 +196,7 @@
 - [Infisical/infisical](https://github.com/Infisical/infisical) [![GitHub 스타](https://img.shields.io/github/stars/Infisical/infisical)](https://github.com/Infisical/infisical/stargazers) - 애플리케이션 시크릿과 인증서를 관리하고 자격증명 교체를 자동화하는 플랫폼.
 - [MiniMax-AI/MFlashKV](https://github.com/MiniMax-AI/MFlashKV) [![GitHub 스타](https://img.shields.io/github/stars/MiniMax-AI/MFlashKV)](https://github.com/MiniMax-AI/MFlashKV/stargazers) - CUDA·Ascend 가속기 커널에서 NVMe SSD 블록을 읽고 쓰는 라이브러리.
 - [deepseek-ai/3FS](https://github.com/deepseek-ai/3FS) [![GitHub 스타](https://img.shields.io/github/stars/deepseek-ai/3FS)](https://github.com/deepseek-ai/3FS/stargazers) - SSD와 RDMA 네트워크를 활용해 AI 학습·추론에 공유 스토리지를 제공하는 분산 파일시스템.
+- [notinferred/keypaste](https://github.com/notinferred/keypaste) [![GitHub 스타](https://img.shields.io/github/stars/notinferred/keypaste)](https://github.com/notinferred/keypaste/stargazers) - KeePass 파일에 자격증명을 저장하고 AI 에이전트의 사용 요청을 승인하거나 규칙으로 제어하는 로컬 도구.
 
 <details>
     <summary>더보기</summary>
