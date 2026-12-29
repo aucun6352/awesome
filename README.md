@@ -51,6 +51,7 @@
 - [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) [![GitHub 스타](https://img.shields.io/github/stars/google-gemini/gemini-skills)](https://github.com/google-gemini/gemini-skills/stargazers) - Gemini API·SDK로 앱을 개발하고 임베딩 기반 검색을 구현하는 데 도움을 주는 에이전트 스킬 모음.
 - [google-gemini/demolab](https://github.com/google-gemini/demolab) [![GitHub 스타](https://img.shields.io/github/stars/google-gemini/demolab)](https://github.com/google-gemini/demolab/stargazers) - 웹 프런트엔드 디자인·대화형 데모 제작·심층 리서치를 위한 Gemini 팀의 에이전트 스킬 모음.
 - [NVlabs/nanolize](https://github.com/NVlabs/nanolize) [![GitHub 스타](https://img.shields.io/github/stars/NVlabs/nanolize)](https://github.com/NVlabs/nanolize/stargazers) - 코딩 에이전트로 기존 코드베이스를 단순화하고 보존할 동작을 검증하는 도구.
+- [cursor/plugins](https://github.com/cursor/plugins) [![GitHub 스타](https://img.shields.io/github/stars/cursor/plugins)](https://github.com/cursor/plugins/stargazers) - Cursor 플러그인 매니페스트 명세와 개발 워크플로·외부 서비스 연동용 공식 플러그인 모음.
 
 
 <details>
@@ -140,6 +141,7 @@
 - [onetwothr1/ink-orchid-painting](https://github.com/onetwothr1/ink-orchid-painting) [![GitHub 스타](https://img.shields.io/github/stars/onetwothr1/ink-orchid-painting)](https://github.com/onetwothr1/ink-orchid-painting/stargazers) - 브라우저에서 난초 수묵화와 어울리는 고전 시를 생성하는 도구.
 - [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) [![GitHub 스타](https://img.shields.io/github/stars/heygen-com/hyperframes)](https://github.com/heygen-com/hyperframes/stargazers) - HTML·CSS·JavaScript로 구성한 장면을 MP4로 렌더링하는 영상 제작 프레임워크.
 - [anomalyco/bloodshot](https://github.com/anomalyco/bloodshot) [![GitHub 스타](https://img.shields.io/github/stars/anomalyco/bloodshot)](https://github.com/anomalyco/bloodshot/stargazers) - Blood 코드로 3D 장면을 모델링하고 렌더링해 합성·편집하는 영상 제작 도구.
+- [fournarin/claymation](https://github.com/fournarin/claymation) [![GitHub 스타](https://img.shields.io/github/stars/fournarin/claymation)](https://github.com/fournarin/claymation/stargazers) - 점토 스톱모션풍 애니메이션을 만드는 Three.js 라이브러리와 코딩 에이전트용 스킬.
 
 ## AI 응용과 모델
 
@@ -150,6 +152,7 @@
 - [lymvista/DeskDive](https://github.com/lymvista/DeskDive) [![GitHub 스타](https://img.shields.io/github/stars/lymvista/DeskDive)](https://github.com/lymvista/DeskDive/stargazers) - 화면 캡처와 마우스·키보드 제어를 MCP 서버로 제공하는 Rust 데스크톱 에이전트.
 - [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA) [![GitHub 스타](https://img.shields.io/github/stars/NVIDIA/NOCA)](https://github.com/NVIDIA/NOCA/stargazers) - 격리된 환경에서 데스크톱·브라우저·터미널 작업을 수행하는 AI 에이전트의 도구 승인과 실행 기록을 살펴보는 연구 도구.
 - [Thysrael/Horizon](https://github.com/Thysrael/Horizon) [![GitHub 스타](https://img.shields.io/github/stars/Thysrael/Horizon)](https://github.com/Thysrael/Horizon/stargazers) - RSS·GitHub 등 여러 출처의 글을 모아 중복을 제거하고 설정한 기준에 따라 AI 브리핑을 생성하는 도구.
+- [dkaraush/tinyasr](https://github.com/dkaraush/tinyasr) [![GitHub 스타](https://img.shields.io/github/stars/dkaraush/tinyasr)](https://github.com/dkaraush/tinyasr/stargazers) - 양자화 모델로 다국어 음성을 실시간 인식하는 Rust 라이브러리로, 브라우저에서는 WebAssembly로 실행된다.
 
 <details>
     <summary>더보기</summary>
