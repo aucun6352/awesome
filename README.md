@@ -22,6 +22,7 @@
 - [warpdotdev/open-factory-spec](https://github.com/warpdotdev/open-factory-spec) [![GitHub 스타](https://img.shields.io/github/stars/warpdotdev/open-factory-spec)](https://github.com/warpdotdev/open-factory-spec/stargazers) - 코딩 에이전트의 역할·워크플로·실행 환경을 Markdown과 YAML로 정의하는 공개 명세.
 - [future-agi/omega](https://github.com/future-agi/omega) [![GitHub 스타](https://img.shields.io/github/stars/future-agi/omega)](https://github.com/future-agi/omega/stargazers) - 일정·웹훅에 반응하고 중단 후 작업을 재개할 수 있는 장기 실행 에이전트 팀용 TypeScript 프레임워크.
 - [google-research/harness2](https://github.com/google-research/harness2) [![GitHub 스타](https://img.shields.io/github/stars/google-research/harness2)](https://github.com/google-research/harness2/stargazers) - 모델 가중치를 고정한 채 같은 작업에서 에이전트 실행 설정의 변경안을 시험·비교하고, 채택한 변경에서 얻은 교훈을 이후 작업에 활용하는 연구 프레임워크.
+- [poteto/noodle](https://github.com/poteto/noodle) [![GitHub 스타](https://img.shields.io/github/stars/poteto/noodle)](https://github.com/poteto/noodle/stargazers) - Markdown 스킬로 실행 조건을 정의하고 코딩 에이전트에 작업을 배정해 별도 Git 워크트리에서 실행하는 도구.
 
 <details>
     <summary>더보기</summary>
@@ -142,6 +143,7 @@
 - [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) [![GitHub 스타](https://img.shields.io/github/stars/heygen-com/hyperframes)](https://github.com/heygen-com/hyperframes/stargazers) - HTML·CSS·JavaScript로 구성한 장면을 MP4로 렌더링하는 영상 제작 프레임워크.
 - [anomalyco/bloodshot](https://github.com/anomalyco/bloodshot) [![GitHub 스타](https://img.shields.io/github/stars/anomalyco/bloodshot)](https://github.com/anomalyco/bloodshot/stargazers) - Blood 코드로 3D 장면을 모델링하고 렌더링해 합성·편집하는 영상 제작 도구.
 - [fournarin/claymation](https://github.com/fournarin/claymation) [![GitHub 스타](https://img.shields.io/github/stars/fournarin/claymation)](https://github.com/fournarin/claymation/stargazers) - 점토 스톱모션풍 애니메이션을 만드는 Three.js 라이브러리와 코딩 에이전트용 스킬.
+- [shinyobjectz/raea](https://github.com/shinyobjectz/raea) [![GitHub 스타](https://img.shields.io/github/stars/shinyobjectz/raea)](https://github.com/shinyobjectz/raea/stargazers) - TypeScript로 작성한 영상과 모션 그래픽을 로컬 GPU로 렌더링하고, 공통 장면을 재사용해 여러 버전을 만드는 도구.
 
 ## AI 응용과 모델
 
