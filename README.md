@@ -23,6 +23,7 @@
 - [future-agi/omega](https://github.com/future-agi/omega) [![GitHub 스타](https://img.shields.io/github/stars/future-agi/omega)](https://github.com/future-agi/omega/stargazers) - 일정·웹훅에 반응하고 중단 후 작업을 재개할 수 있는 장기 실행 에이전트 팀용 TypeScript 프레임워크.
 - [google-research/harness2](https://github.com/google-research/harness2) [![GitHub 스타](https://img.shields.io/github/stars/google-research/harness2)](https://github.com/google-research/harness2/stargazers) - 모델 가중치를 고정한 채 같은 작업에서 에이전트 실행 설정의 변경안을 시험·비교하고, 채택한 변경에서 얻은 교훈을 이후 작업에 활용하는 연구 프레임워크.
 - [poteto/noodle](https://github.com/poteto/noodle) [![GitHub 스타](https://img.shields.io/github/stars/poteto/noodle)](https://github.com/poteto/noodle/stargazers) - Markdown 스킬로 실행 조건을 정의하고 코딩 에이전트에 작업을 배정해 별도 Git 워크트리에서 실행하는 도구.
+- [lobehub/lobehub](https://github.com/lobehub/lobehub) [![GitHub 스타](https://img.shields.io/github/stars/lobehub/lobehub)](https://github.com/lobehub/lobehub/stargazers) - 모델·스킬·MCP 도구를 연결하고 여러 AI 에이전트가 협업하도록 구성하는 작업 공간.
 
 <details>
     <summary>더보기</summary>
@@ -155,6 +156,7 @@
 - [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA) [![GitHub 스타](https://img.shields.io/github/stars/NVIDIA/NOCA)](https://github.com/NVIDIA/NOCA/stargazers) - 격리된 환경에서 데스크톱·브라우저·터미널 작업을 수행하는 AI 에이전트의 도구 승인과 실행 기록을 살펴보는 연구 도구.
 - [Thysrael/Horizon](https://github.com/Thysrael/Horizon) [![GitHub 스타](https://img.shields.io/github/stars/Thysrael/Horizon)](https://github.com/Thysrael/Horizon/stargazers) - RSS·GitHub 등 여러 출처의 글을 모아 중복을 제거하고 설정한 기준에 따라 AI 브리핑을 생성하는 도구.
 - [dkaraush/tinyasr](https://github.com/dkaraush/tinyasr) [![GitHub 스타](https://img.shields.io/github/stars/dkaraush/tinyasr)](https://github.com/dkaraush/tinyasr/stargazers) - 양자화 모델로 다국어 음성을 실시간 인식하는 Rust 라이브러리로, 브라우저에서는 WebAssembly로 실행된다.
+- [Zefan-Cai/LastKV](https://github.com/Zefan-Cai/LastKV) [![GitHub 스타](https://img.shields.io/github/stars/Zefan-Cai/LastKV)](https://github.com/Zefan-Cai/LastKV/stargazers) - 여러 모델 층에서 하나의 KV 캐시를 공유하는 생성 모델 학습·추론용 PyTorch·Triton 라이브러리.
 
 <details>
     <summary>더보기</summary>
@@ -218,6 +220,7 @@
 
 
 - [dream-num/univer](https://github.com/dream-num/univer) [![GitHub 스타](https://img.shields.io/github/stars/dream-num/univer)](https://github.com/dream-num/univer/stargazers) - 스프레드시트·문서 편집과 수식 계산을 애플리케이션에 내장하는 확장형 Office SDK.
+- [github/gitignore](https://github.com/github/gitignore) [![GitHub 스타](https://img.shields.io/github/stars/github/gitignore)](https://github.com/github/gitignore/stargazers) - 언어·프레임워크·개발 도구별 `.gitignore` 템플릿 모음.
 - [vercel-labs/scriptc](https://github.com/vercel-labs/scriptc) [![GitHub 스타](https://img.shields.io/github/stars/vercel-labs/scriptc)](https://github.com/vercel-labs/scriptc/stargazers) - TypeScript 코드를 네이티브 코드로 컴파일하는 컴파일러.
 - [interfere-inc/landmines](https://github.com/interfere-inc/landmines) [![GitHub 스타](https://img.shields.io/github/stars/interfere-inc/landmines)](https://github.com/interfere-inc/landmines/stargazers) - 테스트의 고정 대기·재시도 등 불안정성을 가리는 패턴을 검사하는 Oxlint 규칙 모음.
 - [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) [![GitHub 스타](https://img.shields.io/github/stars/erkamyaman/rust-anything)](https://github.com/erkamyaman/rust-anything/stargazers) - 기존 프로그램의 동작을 기록하고 재생해 Rust로 단계적으로 이식할 때 결과를 비교하는 도구.
