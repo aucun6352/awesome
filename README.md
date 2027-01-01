@@ -78,6 +78,7 @@
 - [heardlabs/heard](https://github.com/heardlabs/heard) [![GitHub 스타](https://img.shields.io/github/stars/heardlabs/heard)](https://github.com/heardlabs/heard/stargazers) - macOS에서 Claude Code와 Codex의 작업 완료·실패·승인 요청을 음성으로 알리는 도구.
 - [mlflow/mlflow](https://github.com/mlflow/mlflow) [![GitHub 스타](https://img.shields.io/github/stars/mlflow/mlflow)](https://github.com/mlflow/mlflow/stargazers) - LLM·에이전트 실행의 추적·평가와 프롬프트 관리를 지원하는 셀프호스팅 가능 플랫폼.
 - [future-agi/future-agi](https://github.com/future-agi/future-agi) [![GitHub 스타](https://img.shields.io/github/stars/future-agi/future-agi)](https://github.com/future-agi/future-agi/stargazers) - 에이전트 실행을 추적·평가하고 모의 사용자 시나리오로 테스트할 수 있는 셀프호스팅 플랫폼.
+- [poteto/brainmaxxing](https://github.com/poteto/brainmaxxing) [![GitHub 스타](https://img.shields.io/github/stars/poteto/brainmaxxing)](https://github.com/poteto/brainmaxxing/stargazers) - Claude Code 세션에서 얻은 교훈을 Obsidian에서 열 수 있는 마크다운 볼트에 저장하고 이후 세션에 불러오는 스킬과 훅 모음.
 
 <details>
     <summary>더보기</summary>
@@ -204,6 +205,7 @@
 - [MiniMax-AI/MFlashKV](https://github.com/MiniMax-AI/MFlashKV) [![GitHub 스타](https://img.shields.io/github/stars/MiniMax-AI/MFlashKV)](https://github.com/MiniMax-AI/MFlashKV/stargazers) - CUDA·Ascend 가속기 커널에서 NVMe SSD 블록을 읽고 쓰는 라이브러리.
 - [deepseek-ai/3FS](https://github.com/deepseek-ai/3FS) [![GitHub 스타](https://img.shields.io/github/stars/deepseek-ai/3FS)](https://github.com/deepseek-ai/3FS/stargazers) - SSD와 RDMA 네트워크를 활용해 AI 학습·추론에 공유 스토리지를 제공하는 분산 파일시스템.
 - [notinferred/keypaste](https://github.com/notinferred/keypaste) [![GitHub 스타](https://img.shields.io/github/stars/notinferred/keypaste)](https://github.com/notinferred/keypaste/stargazers) - KeePass 파일에 자격증명을 저장하고 AI 에이전트의 사용 요청을 승인하거나 규칙으로 제어하는 로컬 도구.
+- [cloudflare/computer](https://github.com/cloudflare/computer) [![GitHub 스타](https://img.shields.io/github/stars/cloudflare/computer)](https://github.com/cloudflare/computer/stargazers) - Cloudflare Durable Objects의 SQLite에 작업 파일을 보관하고 격리된 환경에서 셸 명령이나 JavaScript를 실행하는 라이브러리.
 
 <details>
     <summary>더보기</summary>
@@ -235,6 +237,7 @@
 - [stencil-hq/tern](https://github.com/stencil-hq/tern) [![GitHub 스타](https://img.shields.io/github/stars/stencil-hq/tern)](https://github.com/stencil-hq/tern/stargazers) - 데스크톱·모바일·브라우저에서 같은 셸 세션에 접속할 수 있는 Rust 기반 터미널 멀티플렉서.
 - [anomalyco/blood](https://github.com/anomalyco/blood) [![GitHub 스타](https://img.shields.io/github/stars/anomalyco/blood)](https://github.com/anomalyco/blood/stargazers) - 네이티브 코드와 WebAssembly로 컴파일되는 범용 프로그래밍 언어.
 - [HeyPuter/everything](https://github.com/HeyPuter/everything) [![GitHub 스타](https://img.shields.io/github/stars/HeyPuter/everything)](https://github.com/HeyPuter/everything/stargazers) - 문서·스프레드시트·프레젠테이션 등 오픈소스 웹 앱의 소스 코드를 모은 모노레포.
+- [DavidHDev/react-bits](https://github.com/DavidHDev/react-bits) [![GitHub 스타](https://img.shields.io/github/stars/DavidHDev/react-bits)](https://github.com/DavidHDev/react-bits/stargazers) - 텍스트 효과·배경·상호작용 컴포넌트의 React 예제를 JavaScript와 TypeScript로 제공하는 라이브러리.
 
 
 <details>
